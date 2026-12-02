@@ -1,0 +1,3 @@
+reference_date,from_stop,to_stop,departure_local,arrival_local,reported_vessel,interisland_vehicle_boarding,scope,source_url
+2026-08-22,18,15,11:30,11:40,Samish,not_permitted,dated_footnote_only,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=15&departingterm=18&tripdate=20260822
+2026-08-22,18,15,16:45,16:55,Chelan,not_permitted,dated_footnote_only,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=15&departingterm=18&tripdate=20260822

@@ -1,0 +1,284 @@
+﻿block_id,vessel_name,stop_id,terminal,previous_trip_id,next_trip_id,previous_arrival_local,next_departure_local,scheduled_interval_minutes,evidence
+2,Chelan,15,Orcas Island,11590821260,151890821260,2026-08-21T06:40:00-07:00,2026-08-21T07:05:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,151890821260,181390821260,2026-08-21T07:20:00-07:00,2026-08-21T07:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,181390821260,13190821261,2026-08-21T07:50:00-07:00,2026-08-21T07:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,13190821261,11090821262,2026-08-21T08:35:00-07:00,2026-08-21T09:00:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,10,Friday Harbor,11090821262,10190821262,2026-08-21T10:10:00-07:00,2026-08-21T10:55:00-07:00,45,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,10190821262,11390821262,2026-08-21T12:05:00-07:00,2026-08-21T12:30:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390821262,131590821262,2026-08-21T13:25:00-07:00,2026-08-21T13:25:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,131590821262,15190821263,2026-08-21T13:45:00-07:00,2026-08-21T14:20:00-07:00,35,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,15190821263,11890821263,2026-08-21T15:15:00-07:00,2026-08-21T15:45:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,11890821263,181590821265,2026-08-21T16:45:00-07:00,2026-08-21T16:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,181590821265,151890821264,2026-08-21T16:55:00-07:00,2026-08-21T17:25:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,151890821264,18190821263,2026-08-21T17:40:00-07:00,2026-08-21T17:40:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,18190821263,11390821264,2026-08-21T18:35:00-07:00,2026-08-21T19:05:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390821264,13190821265,2026-08-21T19:50:00-07:00,2026-08-21T20:10:00-07:00,20,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,13190821265,11390821265,2026-08-21T20:55:00-07:00,2026-08-21T21:25:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390821265,131890821263,2026-08-21T22:20:00-07:00,2026-08-21T22:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,131890821263,181590821267,2026-08-21T22:45:00-07:00,2026-08-21T22:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,11590822260,151890822260,2026-08-22T06:40:00-07:00,2026-08-22T07:05:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,151890822260,181390822260,2026-08-22T07:20:00-07:00,2026-08-22T07:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,181390822260,13190822261,2026-08-22T07:50:00-07:00,2026-08-22T07:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,13190822261,11090822262,2026-08-22T08:35:00-07:00,2026-08-22T09:00:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,10,Friday Harbor,11090822262,10190822262,2026-08-22T10:10:00-07:00,2026-08-22T10:55:00-07:00,45,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,10190822262,11390822262,2026-08-22T12:05:00-07:00,2026-08-22T12:30:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390822262,131590822262,2026-08-22T13:25:00-07:00,2026-08-22T13:25:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,131590822262,15190822263,2026-08-22T13:45:00-07:00,2026-08-22T14:20:00-07:00,35,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,15190822263,11890822263,2026-08-22T15:15:00-07:00,2026-08-22T15:45:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,11890822263,181590822265,2026-08-22T16:45:00-07:00,2026-08-22T16:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,181590822265,151890822264,2026-08-22T16:55:00-07:00,2026-08-22T17:25:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,151890822264,18190822263,2026-08-22T17:40:00-07:00,2026-08-22T17:40:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,18190822263,11390822264,2026-08-22T18:35:00-07:00,2026-08-22T19:05:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390822264,13190822265,2026-08-22T19:50:00-07:00,2026-08-22T20:10:00-07:00,20,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,13190822265,11390822265,2026-08-22T20:55:00-07:00,2026-08-22T21:25:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390822265,131890822263,2026-08-22T22:20:00-07:00,2026-08-22T22:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,131890822263,181590822268,2026-08-22T22:45:00-07:00,2026-08-22T22:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,11590823260,151890823260,2026-08-23T06:40:00-07:00,2026-08-23T07:05:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,151890823260,181390823260,2026-08-23T07:20:00-07:00,2026-08-23T07:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,181390823260,13190823261,2026-08-23T07:50:00-07:00,2026-08-23T07:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,13190823261,11090823262,2026-08-23T08:35:00-07:00,2026-08-23T09:00:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,10,Friday Harbor,11090823262,10190823262,2026-08-23T10:10:00-07:00,2026-08-23T10:55:00-07:00,45,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,10190823262,11390823262,2026-08-23T12:05:00-07:00,2026-08-23T12:30:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390823262,131590823262,2026-08-23T13:25:00-07:00,2026-08-23T13:25:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,131590823262,15190823263,2026-08-23T13:45:00-07:00,2026-08-23T14:20:00-07:00,35,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,15190823263,11890823263,2026-08-23T15:15:00-07:00,2026-08-23T15:45:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,11890823263,181590823264,2026-08-23T16:45:00-07:00,2026-08-23T16:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,181590823264,151890823263,2026-08-23T16:55:00-07:00,2026-08-23T17:25:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,151890823263,18190823263,2026-08-23T17:40:00-07:00,2026-08-23T17:40:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,18190823263,11390823264,2026-08-23T18:35:00-07:00,2026-08-23T19:05:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390823264,13190823265,2026-08-23T19:50:00-07:00,2026-08-23T20:10:00-07:00,20,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,13190823265,11390823265,2026-08-23T20:55:00-07:00,2026-08-23T21:25:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390823265,131890823262,2026-08-23T22:20:00-07:00,2026-08-23T22:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,131890823262,181590823267,2026-08-23T22:45:00-07:00,2026-08-23T22:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,11590824260,151890824260,2026-08-24T06:40:00-07:00,2026-08-24T07:05:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,151890824260,181390824260,2026-08-24T07:20:00-07:00,2026-08-24T07:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,181390824260,13190824261,2026-08-24T07:50:00-07:00,2026-08-24T07:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,13190824261,11090824262,2026-08-24T08:35:00-07:00,2026-08-24T09:00:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,10,Friday Harbor,11090824262,10190824262,2026-08-24T10:10:00-07:00,2026-08-24T10:55:00-07:00,45,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,10190824262,11390824262,2026-08-24T12:05:00-07:00,2026-08-24T12:30:00-07:00,25,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390824262,131590824262,2026-08-24T13:25:00-07:00,2026-08-24T13:25:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,131590824262,15190824263,2026-08-24T13:45:00-07:00,2026-08-24T14:20:00-07:00,35,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,15190824263,11890824263,2026-08-24T15:15:00-07:00,2026-08-24T15:45:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,11890824263,181590824265,2026-08-24T16:45:00-07:00,2026-08-24T16:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,15,Orcas Island,181590824265,151890824264,2026-08-24T16:55:00-07:00,2026-08-24T17:25:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,151890824264,18190824263,2026-08-24T17:40:00-07:00,2026-08-24T17:40:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,18190824263,11390824264,2026-08-24T18:35:00-07:00,2026-08-24T19:05:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390824264,13190824265,2026-08-24T19:50:00-07:00,2026-08-24T20:10:00-07:00,20,scheduled_interval_not_engineering_minimum
+2,Chelan,1,Anacortes,13190824265,11390824265,2026-08-24T20:55:00-07:00,2026-08-24T21:25:00-07:00,30,scheduled_interval_not_engineering_minimum
+2,Chelan,13,Lopez Island,11390824265,131890824263,2026-08-24T22:20:00-07:00,2026-08-24T22:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+2,Chelan,18,Shaw Island,131890824263,181590824268,2026-08-24T22:45:00-07:00,2026-08-24T22:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090820264,101390821261,2026-08-20T21:05:00-07:00,2026-08-21T05:50:00-07:00,525,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390821261,131890821260,2026-08-21T06:30:00-07:00,2026-08-21T06:40:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890821260,181590821260,2026-08-21T07:05:00-07:00,2026-08-21T07:05:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590821260,151090821260,2026-08-21T07:25:00-07:00,2026-08-21T07:25:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090821260,101390821262,2026-08-21T08:15:00-07:00,2026-08-21T08:35:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390821262,131890821261,2026-08-21T09:15:00-07:00,2026-08-21T09:25:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890821261,181590821261,2026-08-21T09:50:00-07:00,2026-08-21T09:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590821261,151090821261,2026-08-21T10:10:00-07:00,2026-08-21T10:10:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090821261,101890821262,2026-08-21T11:00:00-07:00,2026-08-21T11:20:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,101890821262,181590821263,2026-08-21T12:15:00-07:00,2026-08-21T12:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590821263,151390821261,2026-08-21T12:35:00-07:00,2026-08-21T12:35:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,151390821261,131090821263,2026-08-21T12:55:00-07:00,2026-08-21T13:05:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,131090821263,101390821265,2026-08-21T14:00:00-07:00,2026-08-21T14:20:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390821265,131890821262,2026-08-21T15:00:00-07:00,2026-08-21T15:10:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890821262,181590821264,2026-08-21T15:35:00-07:00,2026-08-21T15:35:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590821264,151890821263,2026-08-21T15:45:00-07:00,2026-08-21T16:00:00-07:00,15,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,151890821263,181390821262,2026-08-21T16:15:00-07:00,2026-08-21T16:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,181390821262,131090821264,2026-08-21T16:35:00-07:00,2026-08-21T16:45:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,131090821264,101590821264,2026-08-21T17:25:00-07:00,2026-08-21T17:50:00-07:00,25,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,101590821264,151890821265,2026-08-21T19:00:00-07:00,2026-08-21T19:00:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,151890821265,181390821263,2026-08-21T19:15:00-07:00,2026-08-21T19:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,181390821263,131090821265,2026-08-21T19:35:00-07:00,2026-08-21T19:45:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,11090821267,101390822261,2026-08-22T00:25:00-07:00,2026-08-22T05:50:00-07:00,325,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390822261,131890822260,2026-08-22T06:30:00-07:00,2026-08-22T06:40:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890822260,181590822260,2026-08-22T07:05:00-07:00,2026-08-22T07:05:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590822260,151090822260,2026-08-22T07:25:00-07:00,2026-08-22T07:25:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090822260,101390822262,2026-08-22T08:15:00-07:00,2026-08-22T08:35:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390822262,131890822261,2026-08-22T09:15:00-07:00,2026-08-22T09:25:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890822261,181590822261,2026-08-22T09:50:00-07:00,2026-08-22T09:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590822261,151090822261,2026-08-22T10:10:00-07:00,2026-08-22T10:10:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090822261,101890822262,2026-08-22T11:00:00-07:00,2026-08-22T11:20:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,101890822262,181590822263,2026-08-22T12:15:00-07:00,2026-08-22T12:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590822263,151390822261,2026-08-22T12:35:00-07:00,2026-08-22T12:35:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,151390822261,131090822263,2026-08-22T12:55:00-07:00,2026-08-22T13:05:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,131090822263,101390822265,2026-08-22T14:00:00-07:00,2026-08-22T14:20:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390822265,131890822262,2026-08-22T15:00:00-07:00,2026-08-22T15:10:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890822262,181590822264,2026-08-22T15:35:00-07:00,2026-08-22T15:35:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590822264,151890822263,2026-08-22T15:45:00-07:00,2026-08-22T16:00:00-07:00,15,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,151890822263,181390822262,2026-08-22T16:15:00-07:00,2026-08-22T16:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,181390822262,131090822264,2026-08-22T16:35:00-07:00,2026-08-22T16:45:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,131090822264,101590822264,2026-08-22T17:25:00-07:00,2026-08-22T17:50:00-07:00,25,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,101590822264,151890822265,2026-08-22T19:00:00-07:00,2026-08-22T19:00:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,151890822265,181390822263,2026-08-22T19:15:00-07:00,2026-08-22T19:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,181390822263,131590822264,2026-08-22T19:35:00-07:00,2026-08-22T19:45:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,131590822264,151090822264,2026-08-22T20:15:00-07:00,2026-08-22T20:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090822264,101390823261,2026-08-22T21:05:00-07:00,2026-08-23T05:50:00-07:00,525,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390823261,131890823260,2026-08-23T06:30:00-07:00,2026-08-23T06:40:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890823260,181590823260,2026-08-23T07:05:00-07:00,2026-08-23T07:05:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590823260,151090823260,2026-08-23T07:25:00-07:00,2026-08-23T07:25:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090823260,101390823262,2026-08-23T08:15:00-07:00,2026-08-23T08:35:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390823262,131890823261,2026-08-23T09:15:00-07:00,2026-08-23T09:25:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890823261,181590823261,2026-08-23T09:50:00-07:00,2026-08-23T09:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590823261,151090823261,2026-08-23T10:10:00-07:00,2026-08-23T10:10:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090823261,101890823262,2026-08-23T11:00:00-07:00,2026-08-23T11:20:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,101890823262,181590823263,2026-08-23T12:15:00-07:00,2026-08-23T12:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590823263,151390823261,2026-08-23T12:35:00-07:00,2026-08-23T12:35:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,151390823261,131090823263,2026-08-23T12:55:00-07:00,2026-08-23T13:05:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,131090823263,10190823264,2026-08-23T14:00:00-07:00,2026-08-23T14:20:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,101590823263,151890823264,2026-08-23T19:00:00-07:00,2026-08-23T19:00:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,151890823264,181390823262,2026-08-23T19:15:00-07:00,2026-08-23T19:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,181390823262,131590823263,2026-08-23T19:35:00-07:00,2026-08-23T19:45:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,131590823263,151090823263,2026-08-23T20:15:00-07:00,2026-08-23T20:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090823263,101390824261,2026-08-23T21:05:00-07:00,2026-08-24T05:50:00-07:00,525,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390824261,131890824260,2026-08-24T06:30:00-07:00,2026-08-24T06:40:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890824260,181590824260,2026-08-24T07:05:00-07:00,2026-08-24T07:05:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590824260,151090824260,2026-08-24T07:25:00-07:00,2026-08-24T07:25:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090824260,101390824262,2026-08-24T08:15:00-07:00,2026-08-24T08:35:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390824262,131890824261,2026-08-24T09:15:00-07:00,2026-08-24T09:25:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890824261,181590824261,2026-08-24T09:50:00-07:00,2026-08-24T09:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590824261,151090824261,2026-08-24T10:10:00-07:00,2026-08-24T10:10:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090824261,101890824262,2026-08-24T11:00:00-07:00,2026-08-24T11:20:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,101890824262,181590824263,2026-08-24T12:15:00-07:00,2026-08-24T12:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590824263,151390824261,2026-08-24T12:35:00-07:00,2026-08-24T12:35:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,151390824261,131090824263,2026-08-24T12:55:00-07:00,2026-08-24T13:05:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,131090824263,101390824265,2026-08-24T14:00:00-07:00,2026-08-24T14:20:00-07:00,20,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,101390824265,131890824262,2026-08-24T15:00:00-07:00,2026-08-24T15:10:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,131890824262,181590824264,2026-08-24T15:35:00-07:00,2026-08-24T15:35:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,181590824264,151890824263,2026-08-24T15:45:00-07:00,2026-08-24T16:00:00-07:00,15,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,151890824263,181390824262,2026-08-24T16:15:00-07:00,2026-08-24T16:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,181390824262,131090824264,2026-08-24T16:35:00-07:00,2026-08-24T16:45:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,131090824264,101590824264,2026-08-24T17:25:00-07:00,2026-08-24T17:50:00-07:00,25,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,101590824264,151890824265,2026-08-24T19:00:00-07:00,2026-08-24T19:00:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,18,Shaw Island,151890824265,181390824263,2026-08-24T19:15:00-07:00,2026-08-24T19:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,13,Lopez Island,181390824263,131590824264,2026-08-24T19:35:00-07:00,2026-08-24T19:45:00-07:00,10,scheduled_interval_not_engineering_minimum
+33,Tillikum,15,Orcas Island,131590824264,151090824264,2026-08-24T20:15:00-07:00,2026-08-24T20:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+33,Tillikum,10,Friday Harbor,151090824264,101390825261,2026-08-24T21:05:00-07:00,2026-08-25T05:50:00-07:00,525,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190820266,11390821260,2026-08-21T00:05:00-07:00,2026-08-21T06:10:00-07:00,365,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,11390821260,131090821261,2026-08-21T07:00:00-07:00,2026-08-21T07:00:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,131090821261,10190821261,2026-08-21T07:35:00-07:00,2026-08-21T08:05:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,10190821261,11390821261,2026-08-21T09:15:00-07:00,2026-08-21T09:35:00-07:00,20,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,11390821261,13190821262,2026-08-21T10:20:00-07:00,2026-08-21T10:45:00-07:00,25,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190821262,11090821263,2026-08-21T11:30:00-07:00,2026-08-21T12:00:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090821263,101390821264,2026-08-21T13:10:00-07:00,2026-08-21T13:55:00-07:00,45,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,101390821264,13190821263,2026-08-21T14:40:00-07:00,2026-08-21T14:40:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190821263,11090821265,2026-08-21T15:25:00-07:00,2026-08-21T16:45:00-07:00,80,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090821265,10190821265,2026-08-21T17:55:00-07:00,2026-08-21T18:35:00-07:00,40,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,10190821265,11090821266,2026-08-21T19:45:00-07:00,2026-08-21T20:15:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090821266,101590821265,2026-08-21T21:25:00-07:00,2026-08-21T21:50:00-07:00,25,scheduled_interval_not_engineering_minimum
+38,Yakima,15,Orcas Island,101590821265,151890821266,2026-08-21T22:45:00-07:00,2026-08-21T22:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,18,Shaw Island,151890821266,181390821264,2026-08-21T22:55:00-07:00,2026-08-21T22:55:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,181390821264,13190821266,2026-08-21T23:20:00-07:00,2026-08-21T23:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190821266,11390822260,2026-08-22T00:05:00-07:00,2026-08-22T06:10:00-07:00,365,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,11390822260,131090822261,2026-08-22T07:00:00-07:00,2026-08-22T07:00:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,131090822261,10190822261,2026-08-22T07:35:00-07:00,2026-08-22T08:05:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,10190822261,11390822261,2026-08-22T09:15:00-07:00,2026-08-22T09:35:00-07:00,20,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,11390822261,13190822262,2026-08-22T10:20:00-07:00,2026-08-22T10:45:00-07:00,25,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190822262,11090822263,2026-08-22T11:30:00-07:00,2026-08-22T12:00:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090822263,101390822264,2026-08-22T13:10:00-07:00,2026-08-22T13:55:00-07:00,45,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,101390822264,13190822263,2026-08-22T14:40:00-07:00,2026-08-22T14:40:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190822263,11090822265,2026-08-22T15:25:00-07:00,2026-08-22T16:45:00-07:00,80,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090822265,10190822265,2026-08-22T17:55:00-07:00,2026-08-22T18:35:00-07:00,40,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,10190822265,11090822266,2026-08-22T19:45:00-07:00,2026-08-22T20:15:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090822266,101590822265,2026-08-22T21:25:00-07:00,2026-08-22T21:50:00-07:00,25,scheduled_interval_not_engineering_minimum
+38,Yakima,15,Orcas Island,101590822265,151890822266,2026-08-22T22:45:00-07:00,2026-08-22T22:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,18,Shaw Island,151890822266,181390822264,2026-08-22T22:55:00-07:00,2026-08-22T22:55:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,181390822264,13190822266,2026-08-22T23:20:00-07:00,2026-08-22T23:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190822266,11390823260,2026-08-23T00:05:00-07:00,2026-08-23T06:10:00-07:00,365,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,11390823260,131090823261,2026-08-23T07:00:00-07:00,2026-08-23T07:00:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,131090823261,10190823261,2026-08-23T07:35:00-07:00,2026-08-23T08:05:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,10190823261,11390823261,2026-08-23T09:15:00-07:00,2026-08-23T09:35:00-07:00,20,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,11390823261,13190823262,2026-08-23T10:20:00-07:00,2026-08-23T10:45:00-07:00,25,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190823262,11090823263,2026-08-23T11:30:00-07:00,2026-08-23T12:00:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090823263,101390823264,2026-08-23T13:10:00-07:00,2026-08-23T13:55:00-07:00,45,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,101390823264,13190823263,2026-08-23T14:40:00-07:00,2026-08-23T14:40:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190823263,11090823265,2026-08-23T15:25:00-07:00,2026-08-23T16:45:00-07:00,80,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090823265,10190823266,2026-08-23T17:55:00-07:00,2026-08-23T18:35:00-07:00,40,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,10190823266,11090823266,2026-08-23T19:45:00-07:00,2026-08-23T20:15:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090823266,101590823264,2026-08-23T21:25:00-07:00,2026-08-23T21:50:00-07:00,25,scheduled_interval_not_engineering_minimum
+38,Yakima,15,Orcas Island,101590823264,151890823265,2026-08-23T22:45:00-07:00,2026-08-23T22:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,18,Shaw Island,151890823265,181390823263,2026-08-23T22:55:00-07:00,2026-08-23T22:55:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,181390823263,13190823266,2026-08-23T23:20:00-07:00,2026-08-23T23:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190823266,11390824260,2026-08-24T00:05:00-07:00,2026-08-24T06:10:00-07:00,365,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,11390824260,131090824261,2026-08-24T07:00:00-07:00,2026-08-24T07:00:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,131090824261,10190824261,2026-08-24T07:35:00-07:00,2026-08-24T08:05:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,10190824261,11390824261,2026-08-24T09:15:00-07:00,2026-08-24T09:35:00-07:00,20,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,11390824261,13190824262,2026-08-24T10:20:00-07:00,2026-08-24T10:45:00-07:00,25,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190824262,11090824263,2026-08-24T11:30:00-07:00,2026-08-24T12:00:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090824263,101390824264,2026-08-24T13:10:00-07:00,2026-08-24T13:55:00-07:00,45,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,101390824264,13190824263,2026-08-24T14:40:00-07:00,2026-08-24T14:40:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,13190824263,11090824265,2026-08-24T15:25:00-07:00,2026-08-24T16:45:00-07:00,80,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090824265,10190824265,2026-08-24T17:55:00-07:00,2026-08-24T18:35:00-07:00,40,scheduled_interval_not_engineering_minimum
+38,Yakima,1,Anacortes,10190824265,11090824266,2026-08-24T19:45:00-07:00,2026-08-24T20:15:00-07:00,30,scheduled_interval_not_engineering_minimum
+38,Yakima,10,Friday Harbor,11090824266,101590824265,2026-08-24T21:25:00-07:00,2026-08-24T21:50:00-07:00,25,scheduled_interval_not_engineering_minimum
+38,Yakima,15,Orcas Island,101590824265,151890824266,2026-08-24T22:45:00-07:00,2026-08-24T22:45:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,18,Shaw Island,151890824266,181390824264,2026-08-24T22:55:00-07:00,2026-08-24T22:55:00-07:00,0,scheduled_interval_not_engineering_minimum
+38,Yakima,13,Lopez Island,181390824264,13190824266,2026-08-24T23:20:00-07:00,2026-08-24T23:20:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,15190820265,11090821260,2026-08-20T22:20:00-07:00,2026-08-21T04:00:00-07:00,340,scheduled_interval_not_engineering_minimum
+69,Samish,10,Friday Harbor,11090821260,101390821260,2026-08-21T05:10:00-07:00,2026-08-21T05:35:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,13,Lopez Island,101390821260,13190821260,2026-08-21T06:15:00-07:00,2026-08-21T06:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,13190821260,11590821261,2026-08-21T07:00:00-07:00,2026-08-21T07:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,11590821261,151890821261,2026-08-21T08:20:00-07:00,2026-08-21T08:50:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,151890821261,18190821261,2026-08-21T09:05:00-07:00,2026-08-21T09:05:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,18190821261,11890821262,2026-08-21T10:00:00-07:00,2026-08-21T10:30:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,11890821262,181590821262,2026-08-21T11:30:00-07:00,2026-08-21T11:30:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,181590821262,151890821262,2026-08-21T11:40:00-07:00,2026-08-21T12:15:00-07:00,35,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,151890821262,18190821262,2026-08-21T12:30:00-07:00,2026-08-21T12:30:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,18190821262,11090821264,2026-08-21T13:25:00-07:00,2026-08-21T14:00:00-07:00,35,scheduled_interval_not_engineering_minimum
+69,Samish,10,Friday Harbor,11090821264,10190821264,2026-08-21T15:10:00-07:00,2026-08-21T15:50:00-07:00,40,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,10190821264,11390821263,2026-08-21T17:00:00-07:00,2026-08-21T17:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,13,Lopez Island,11390821263,13190821264,2026-08-21T18:10:00-07:00,2026-08-21T18:35:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,13190821264,11890821264,2026-08-21T19:20:00-07:00,2026-08-21T19:50:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,11890821264,181590821266,2026-08-21T20:50:00-07:00,2026-08-21T20:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,181590821266,15190821265,2026-08-21T21:00:00-07:00,2026-08-21T21:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,15190821265,11090822260,2026-08-21T22:20:00-07:00,2026-08-22T04:00:00-07:00,340,scheduled_interval_not_engineering_minimum
+69,Samish,10,Friday Harbor,11090822260,101390822260,2026-08-22T05:10:00-07:00,2026-08-22T05:35:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,13,Lopez Island,101390822260,13190822260,2026-08-22T06:15:00-07:00,2026-08-22T06:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,13190822260,11590822261,2026-08-22T07:00:00-07:00,2026-08-22T07:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,11590822261,151890822261,2026-08-22T08:20:00-07:00,2026-08-22T08:50:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,151890822261,18190822261,2026-08-22T09:05:00-07:00,2026-08-22T09:05:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,18190822261,11890822262,2026-08-22T10:00:00-07:00,2026-08-22T10:30:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,11890822262,181590822262,2026-08-22T11:30:00-07:00,2026-08-22T11:30:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,181590822262,151890822262,2026-08-22T11:40:00-07:00,2026-08-22T12:15:00-07:00,35,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,151890822262,18190822262,2026-08-22T12:30:00-07:00,2026-08-22T12:30:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,18190822262,11090822264,2026-08-22T13:25:00-07:00,2026-08-22T14:00:00-07:00,35,scheduled_interval_not_engineering_minimum
+69,Samish,10,Friday Harbor,11090822264,10190822264,2026-08-22T15:10:00-07:00,2026-08-22T15:50:00-07:00,40,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,10190822264,11390822263,2026-08-22T17:00:00-07:00,2026-08-22T17:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,13,Lopez Island,11390822263,13190822264,2026-08-22T18:10:00-07:00,2026-08-22T18:35:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,13190822264,11890822264,2026-08-22T19:20:00-07:00,2026-08-22T19:50:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,11890822264,181590822267,2026-08-22T20:50:00-07:00,2026-08-22T20:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,181590822267,15190822265,2026-08-22T21:00:00-07:00,2026-08-22T21:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,15190822265,11090823260,2026-08-22T22:20:00-07:00,2026-08-23T04:00:00-07:00,340,scheduled_interval_not_engineering_minimum
+69,Samish,10,Friday Harbor,11090823260,101390823260,2026-08-23T05:10:00-07:00,2026-08-23T05:35:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,13,Lopez Island,101390823260,13190823260,2026-08-23T06:15:00-07:00,2026-08-23T06:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,13190823260,11590823261,2026-08-23T07:00:00-07:00,2026-08-23T07:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,11590823261,151890823261,2026-08-23T08:20:00-07:00,2026-08-23T08:50:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,151890823261,18190823261,2026-08-23T09:05:00-07:00,2026-08-23T09:05:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,18190823261,11890823262,2026-08-23T10:00:00-07:00,2026-08-23T10:30:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,11890823262,181590823262,2026-08-23T11:30:00-07:00,2026-08-23T11:30:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,181590823262,151890823262,2026-08-23T11:40:00-07:00,2026-08-23T12:15:00-07:00,35,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,151890823262,18190823262,2026-08-23T12:30:00-07:00,2026-08-23T12:30:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,18190823262,11090823264,2026-08-23T13:25:00-07:00,2026-08-23T14:00:00-07:00,35,scheduled_interval_not_engineering_minimum
+69,Samish,10,Friday Harbor,11090823264,10190823265,2026-08-23T15:10:00-07:00,2026-08-23T15:50:00-07:00,40,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,10190823265,11390823263,2026-08-23T17:00:00-07:00,2026-08-23T17:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,13,Lopez Island,11390823263,13190823264,2026-08-23T18:10:00-07:00,2026-08-23T18:35:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,13190823264,11890823264,2026-08-23T19:20:00-07:00,2026-08-23T19:50:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,11890823264,181590823266,2026-08-23T20:50:00-07:00,2026-08-23T20:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,181590823266,15190823265,2026-08-23T21:00:00-07:00,2026-08-23T21:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,15190823265,11090824260,2026-08-23T22:20:00-07:00,2026-08-24T04:00:00-07:00,340,scheduled_interval_not_engineering_minimum
+69,Samish,10,Friday Harbor,11090824260,101390824260,2026-08-24T05:10:00-07:00,2026-08-24T05:35:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,13,Lopez Island,101390824260,13190824260,2026-08-24T06:15:00-07:00,2026-08-24T06:15:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,13190824260,11590824261,2026-08-24T07:00:00-07:00,2026-08-24T07:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,11590824261,151890824261,2026-08-24T08:20:00-07:00,2026-08-24T08:50:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,151890824261,18190824261,2026-08-24T09:05:00-07:00,2026-08-24T09:05:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,18190824261,11890824262,2026-08-24T10:00:00-07:00,2026-08-24T10:30:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,11890824262,181590824262,2026-08-24T11:30:00-07:00,2026-08-24T11:30:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,181590824262,151890824262,2026-08-24T11:40:00-07:00,2026-08-24T12:15:00-07:00,35,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,151890824262,18190824262,2026-08-24T12:30:00-07:00,2026-08-24T12:30:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,18190824262,11090824264,2026-08-24T13:25:00-07:00,2026-08-24T14:00:00-07:00,35,scheduled_interval_not_engineering_minimum
+69,Samish,10,Friday Harbor,11090824264,10190824264,2026-08-24T15:10:00-07:00,2026-08-24T15:50:00-07:00,40,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,10190824264,11390824263,2026-08-24T17:00:00-07:00,2026-08-24T17:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,13,Lopez Island,11390824263,13190824264,2026-08-24T18:10:00-07:00,2026-08-24T18:35:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,13190824264,11890824264,2026-08-24T19:20:00-07:00,2026-08-24T19:50:00-07:00,30,scheduled_interval_not_engineering_minimum
+69,Samish,18,Shaw Island,11890824264,181590824267,2026-08-24T20:50:00-07:00,2026-08-24T20:50:00-07:00,0,scheduled_interval_not_engineering_minimum
+69,Samish,15,Orcas Island,181590824267,15190824265,2026-08-24T21:00:00-07:00,2026-08-24T21:25:00-07:00,25,scheduled_interval_not_engineering_minimum
+69,Samish,1,Anacortes,15190824265,11090825260,2026-08-24T22:20:00-07:00,2026-08-25T04:00:00-07:00,340,scheduled_interval_not_engineering_minimum

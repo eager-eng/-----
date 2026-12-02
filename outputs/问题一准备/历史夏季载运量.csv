@@ -1,0 +1,7 @@
+period,wsf_report_row,reported_total_riders,vehicle_crossings,reported_vehicle_passengers,reported_foot_passengers,foot_and_vehicle_passenger_interpretation,source_pdf_page
+2025Q3,Anacortes-Lopez,109733,49083,40676,19974,report fields are observed aggregates across directions,2
+2025Q3,Anacortes-Shaw,10975,4941,3446,2588,report fields are observed aggregates across directions,3
+2025Q3,Anacortes-Orcas,229435,99707,105202,24526,report fields are observed aggregates across directions,3
+2025Q3,Anacortes-Friday Harbor,346236,117084,126236,102916,report fields are observed aggregates across directions,3
+2025Q3,InterIsland,25098,25098,,,report zero passenger cells not usable as zero walk-ons or zero passengers,3
+2025Q3,Ana-Sj SubTotal,721477,295913,275560,150004,subtotals follow reporting coverage and include InterIsland vehicles,3

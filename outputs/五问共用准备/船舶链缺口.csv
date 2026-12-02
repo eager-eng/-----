@@ -1,0 +1,8 @@
+﻿block_id,vessel_name,previous_trip_id,next_trip_id,from_stop,to_stop,earliest_local,latest_local,available_minutes,status,scheduled_leg_samples,scheduled_sailing_min_minutes,scheduled_sailing_max_minutes,passenger_capacity_credit,working_interpretation
+2,Chelan,181590820268,11590821260,15,1,2026-08-20T22:55:00-07:00,2026-08-21T05:45:00-07:00,410,missing_link_not_passenger_capacity,8,55,55,0,possible_nonrevenue_reposition_unverified
+2,Chelan,181590821267,11590822260,15,1,2026-08-21T22:55:00-07:00,2026-08-22T05:45:00-07:00,410,missing_link_not_passenger_capacity,8,55,55,0,possible_nonrevenue_reposition_unverified
+2,Chelan,181590822268,11590823260,15,1,2026-08-22T22:55:00-07:00,2026-08-23T05:45:00-07:00,410,missing_link_not_passenger_capacity,8,55,55,0,possible_nonrevenue_reposition_unverified
+2,Chelan,181590823267,11590824260,15,1,2026-08-23T22:55:00-07:00,2026-08-24T05:45:00-07:00,410,missing_link_not_passenger_capacity,8,55,55,0,possible_nonrevenue_reposition_unverified
+2,Chelan,181590824268,11590825260,15,1,2026-08-24T22:55:00-07:00,2026-08-25T05:45:00-07:00,410,missing_link_not_passenger_capacity,8,55,55,0,possible_nonrevenue_reposition_unverified
+33,Tillikum,131090821265,11090821267,10,1,2026-08-21T20:25:00-07:00,2026-08-21T23:00:00-07:00,155,missing_link_not_passenger_capacity,17,70,85,0,possible_nonrevenue_reposition_unverified
+33,Tillikum,10190823264,101590823263,1,10,2026-08-23T15:45:00-07:00,2026-08-23T17:50:00-07:00,125,missing_link_not_passenger_capacity,25,70,85,0,possible_nonrevenue_reposition_unverified

@@ -1,0 +1,6 @@
+﻿port,terminal,tier,baseline_wait_rank,tidal_wait_rank,capacity_refusal_in_one_shape,s_tier_wait_rank,s_tier_capacity_refused_boarding_attempt_people,demand_080_rank,demand_120_rank,tidal_080_rank,tidal_120_rank
+1,Anacortes,stable,1,1,True,1,563,1,1,1,1
+10,Friday Harbor,conditional,3,2,True,2,31,2,4,2,4
+13,Lopez,watch,4,4,True,4,534,4,3,4,3
+15,Orcas,conditional,2,3,True,3,0,3,2,3,2
+18,Shaw,watch,5,5,True,5,0,5,5,5,5

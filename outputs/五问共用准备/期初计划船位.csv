@@ -1,0 +1,5 @@
+﻿block_id,vessel_name,previous_trip_id,previous_end_stop,previous_arrival,window_start_planned_state,evidence
+2,Chelan,181590820268,15,2026-08-20T22:55:00-07:00,last_known_stop,scheduled_leg_inference_not_actual_berth
+33,Tillikum,151090820264,10,2026-08-20T21:05:00-07:00,last_known_stop,scheduled_leg_inference_not_actual_berth
+38,Yakima,13190820266,1,2026-08-21T00:05:00-07:00,in_transit,scheduled_leg_inference_not_actual_berth
+69,Samish,15190820265,1,2026-08-20T22:20:00-07:00,last_known_stop,scheduled_leg_inference_not_actual_berth

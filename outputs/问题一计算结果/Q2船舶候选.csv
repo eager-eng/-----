@@ -1,0 +1,5 @@
+﻿case,leg_id,ship,clock,from_terminal,to_terminal,affected_departures,affected_vessels,affected_departure_minutes,affected_arrivals,affected_ids,change_wait_hours,change_missed,change_completed_people,change_completion_pp,change_p90_minutes,candidate_rank
+vessel_representative,101590822264,Tillikum,2026-08-22 17:50,Friday Harbor,Orcas,4,1,40,4,151890822265 181390822263 131590822264 151090822264,21.833333333328483,0,0,0.0,0,1
+vessel_representative,101590821265,Yakima,2026-08-21 21:50,Friday Harbor,Orcas,3,1,45,3,151890821266 181390821264 13190821266,93.0,0,0,0.0,0,2
+vessel_representative,11390821265,Chelan,2026-08-21 21:25,Anacortes,Lopez,2,1,30,2,131890821263 181590821267,69.25,0,0,0.0,0,3
+vessel_representative,101390821260,Samish,2026-08-21 05:35,Friday Harbor,Lopez,1,1,15,1,13190821260,65.08333333332848,20,0,0.0,0,4

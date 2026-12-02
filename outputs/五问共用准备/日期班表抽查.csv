@@ -1,0 +1,11 @@
+service_date,from_stop,to_stop,departure_local,arrival_local,vessel,source_url
+20260821,18,1,07:20,08:35,Chelan,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=1&departingterm=18&tripdate=20260821
+20260821,18,1,09:05,10:00,Samish,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=1&departingterm=18&tripdate=20260821
+20260821,18,1,12:30,13:25,Samish,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=1&departingterm=18&tripdate=20260821
+20260821,18,1,17:40,18:35,Chelan,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=1&departingterm=18&tripdate=20260821
+20260821,18,1,20:50,22:20,Samish,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=1&departingterm=18&tripdate=20260821
+20260821,18,1,22:55,00:05,Yakima,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=1&departingterm=18&tripdate=20260821
+20260821,13,15,06:40,07:25,Tillikum,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=15&departingterm=13&tripdate=20260821
+20260821,13,15,09:25,10:10,Tillikum,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=15&departingterm=13&tripdate=20260821
+20260822,18,15,11:30,11:40,Samish,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=15&departingterm=18&tripdate=20260822
+20260822,18,15,16:45,16:55,Chelan,https://wsdot.com/Ferries/Schedule/ScheduleDetail.aspx?arrivingterm=15&departingterm=18&tripdate=20260822

@@ -1,0 +1,20 @@
+﻿from_stop,to_stop,from_terminal,to_terminal,scheduled_leg_samples,scheduled_sailing_min_minutes,scheduled_sailing_max_minutes,evidence
+1,10,Anacortes,Friday Harbor,25,70,85,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+1,13,Anacortes,Lopez Island,24,45,55,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+1,15,Anacortes,Orcas Island,8,55,55,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+1,18,Anacortes,Shaw Island,12,60,60,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+10,1,Friday Harbor,Anacortes,17,70,85,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+10,13,Friday Harbor,Lopez Island,19,40,45,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+10,15,Friday Harbor,Orcas Island,8,55,70,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+10,18,Friday Harbor,Shaw Island,4,55,55,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+13,1,Lopez Island,Anacortes,28,45,45,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+13,10,Lopez Island,Friday Harbor,12,35,55,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+13,15,Lopez Island,Orcas Island,7,20,30,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+13,18,Lopez Island,Shaw Island,15,25,25,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+15,1,Orcas Island,Anacortes,8,55,55,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+15,10,Orcas Island,Friday Harbor,11,50,50,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+15,13,Orcas Island,Lopez Island,4,20,20,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+15,18,Orcas Island,Shaw Island,27,10,15,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+18,1,Shaw Island,Anacortes,12,55,55,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+18,13,Shaw Island,Lopez Island,15,20,30,scheduled_passenger_legs_not_deadhead_or_engineering_minimum
+18,15,Shaw Island,Orcas Island,31,10,20,scheduled_passenger_legs_not_deadhead_or_engineering_minimum

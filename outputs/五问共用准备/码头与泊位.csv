@@ -1,0 +1,6 @@
+gtfs_stop_id,terminal,latitude,longitude,main_slip_numbers,tie_up_slip_numbers,vehicle_holding_2006_design_reference,actual_2026_holding,actual_berth_occupancy,notes
+1,Anacortes,48.506483,-122.678254,1;2,3;4,450,,,WSF Exhibit 330-14 and Exhibit 520-2
+10,Friday Harbor,48.535066,-123.014750,1,2,136,,,WSF Exhibit 330-14 and Exhibit 520-2
+13,Lopez Island,48.570421,-122.883628,1,,88,,,WSF Exhibit 330-14 and Exhibit 520-2
+15,Orcas Island,48.597930,-122.944101,1,,175,,,WSF Exhibit 330-14 and Exhibit 520-2
+18,Shaw Island,48.584021,-122.929298,1,,22,,,WSF Exhibit 330-14 and Exhibit 520-2

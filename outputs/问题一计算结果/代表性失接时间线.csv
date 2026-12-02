@@ -1,0 +1,4 @@
+﻿case,injected_leg,transfer_stop,original_incoming_arrival,original_outgoing_departure,actual_outgoing_departure,actual_transfer_ready,actual_cutoff,reason,people,incoming_service,outgoing_service
+tight_transfer,101890821262,Shaw,2026-08-21 12:15,2026-08-21 12:30,2026-08-21 12:30,2026-08-21 12:40,2026-08-21 12:25,connection_cutoff,38,101890821262,18190821262
+berth_reference,10190821262,Shaw,2026-08-21 12:15,2026-08-21 12:30,2026-08-21 12:30,,2026-08-21 12:25,upstream_not_at_reference,28,101890821262,18190821262
+E3_conditional_berth_3min,10190821262,Shaw,2026-08-21 12:15,2026-08-21 12:30,2026-08-21 12:30,,2026-08-21 12:25,upstream_not_at_reference,28,101890821262,18190821262

@@ -1,0 +1,17 @@
+{
+  "guide_cells_by_rating": {
+    "LF": 54,
+    "OF": 58,
+    "SF": 68,
+    "UF": 125,
+    "no_sailing_in_guide": 10
+  },
+  "window_legs_by_exact_origin_weekday_time_match": {
+    "LF": 32,
+    "OF": 29,
+    "SF": 42,
+    "UF": 74,
+    "unlisted": 110
+  },
+  "match_basis": "descriptive vehicle fill rating at published departure; no demand or destination inference"
+}

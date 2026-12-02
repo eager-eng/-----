@@ -1,0 +1,316 @@
+origin_stop_id,origin_terminal,weekday,scheduled_departure_local,vehicle_fill_category
+1,Anacortes,Mon,04:00,UF
+1,Anacortes,Tue,04:00,UF
+1,Anacortes,Wed,04:00,UF
+1,Anacortes,Thu,04:00,UF
+1,Anacortes,Fri,04:00,UF
+1,Anacortes,Sat,04:00,UF
+1,Anacortes,Sun,04:00,UF
+1,Anacortes,Mon,05:45,UF
+1,Anacortes,Tue,05:45,UF
+1,Anacortes,Wed,05:45,UF
+1,Anacortes,Thu,05:45,UF
+1,Anacortes,Fri,05:45,UF
+1,Anacortes,Sat,05:45,UF
+1,Anacortes,Sun,05:45,UF
+1,Anacortes,Mon,06:10,SF
+1,Anacortes,Tue,06:10,SF
+1,Anacortes,Wed,06:10,SF
+1,Anacortes,Thu,06:10,SF
+1,Anacortes,Fri,06:10,SF
+1,Anacortes,Sat,06:10,SF
+1,Anacortes,Sun,06:10,UF
+1,Anacortes,Mon,07:25,UF
+1,Anacortes,Tue,07:25,SF
+1,Anacortes,Wed,07:25,SF
+1,Anacortes,Thu,07:25,SF
+1,Anacortes,Fri,07:25,SF
+1,Anacortes,Sat,07:25,SF
+1,Anacortes,Sun,07:25,UF
+1,Anacortes,Mon,09:00,OF
+1,Anacortes,Tue,09:00,OF
+1,Anacortes,Wed,09:00,OF
+1,Anacortes,Thu,09:00,LF
+1,Anacortes,Fri,09:00,OF
+1,Anacortes,Sat,09:00,LF
+1,Anacortes,Sun,09:00,OF
+1,Anacortes,Mon,09:35,UF
+1,Anacortes,Tue,09:35,UF
+1,Anacortes,Wed,09:35,UF
+1,Anacortes,Thu,09:35,SF
+1,Anacortes,Fri,09:35,SF
+1,Anacortes,Sat,09:35,UF
+1,Anacortes,Sun,09:35,UF
+1,Anacortes,Mon,10:30,OF
+1,Anacortes,Tue,10:30,OF
+1,Anacortes,Wed,10:30,OF
+1,Anacortes,Thu,10:30,LF
+1,Anacortes,Fri,10:30,LF
+1,Anacortes,Sat,10:30,LF
+1,Anacortes,Sun,10:30,LF
+1,Anacortes,Mon,12:00,LF
+1,Anacortes,Tue,12:00,LF
+1,Anacortes,Wed,12:00,LF
+1,Anacortes,Thu,12:00,LF
+1,Anacortes,Fri,12:00,LF
+1,Anacortes,Sat,12:00,LF
+1,Anacortes,Sun,12:00,LF
+1,Anacortes,Mon,12:30,OF
+1,Anacortes,Tue,12:30,OF
+1,Anacortes,Wed,12:30,OF
+1,Anacortes,Thu,12:30,OF
+1,Anacortes,Fri,12:30,LF
+1,Anacortes,Sat,12:30,OF
+1,Anacortes,Sun,12:30,OF
+1,Anacortes,Mon,14:00,OF
+1,Anacortes,Tue,14:00,OF
+1,Anacortes,Wed,14:00,OF
+1,Anacortes,Thu,14:00,LF
+1,Anacortes,Fri,14:00,LF
+1,Anacortes,Sat,14:00,OF
+1,Anacortes,Sun,14:00,OF
+1,Anacortes,Mon,15:45,LF
+1,Anacortes,Tue,15:45,LF
+1,Anacortes,Wed,15:45,LF
+1,Anacortes,Thu,15:45,LF
+1,Anacortes,Fri,15:45,LF
+1,Anacortes,Sat,15:45,OF
+1,Anacortes,Sun,15:45,LF
+1,Anacortes,Mon,16:45,OF
+1,Anacortes,Tue,16:45,OF
+1,Anacortes,Wed,16:45,SF
+1,Anacortes,Thu,16:45,OF
+1,Anacortes,Fri,16:45,OF
+1,Anacortes,Sat,16:45,OF
+1,Anacortes,Sun,16:45,OF
+1,Anacortes,Mon,17:25,SF
+1,Anacortes,Tue,17:25,SF
+1,Anacortes,Wed,17:25,OF
+1,Anacortes,Thu,17:25,OF
+1,Anacortes,Fri,17:25,SF
+1,Anacortes,Sat,17:25,UF
+1,Anacortes,Sun,17:25,SF
+1,Anacortes,Mon,19:05,SF
+1,Anacortes,Tue,19:05,no_sailing_in_guide
+1,Anacortes,Wed,19:05,no_sailing_in_guide
+1,Anacortes,Thu,19:05,SF
+1,Anacortes,Fri,19:05,SF
+1,Anacortes,Sat,19:05,SF
+1,Anacortes,Sun,19:05,SF
+1,Anacortes,Mon,19:50,UF
+1,Anacortes,Tue,19:50,OF
+1,Anacortes,Wed,19:50,LF
+1,Anacortes,Thu,19:50,UF
+1,Anacortes,Fri,19:50,UF
+1,Anacortes,Sat,19:50,UF
+1,Anacortes,Sun,19:50,UF
+1,Anacortes,Mon,20:15,SF
+1,Anacortes,Tue,20:15,SF
+1,Anacortes,Wed,20:15,SF
+1,Anacortes,Thu,20:15,SF
+1,Anacortes,Fri,20:15,SF
+1,Anacortes,Sat,20:15,UF
+1,Anacortes,Sun,20:15,SF
+1,Anacortes,Mon,21:25,UF
+1,Anacortes,Tue,21:25,UF
+1,Anacortes,Wed,21:25,UF
+1,Anacortes,Thu,21:25,UF
+1,Anacortes,Fri,21:25,UF
+1,Anacortes,Sat,21:25,UF
+1,Anacortes,Sun,21:25,UF
+1,Anacortes,Mon,23:00,no_sailing_in_guide
+1,Anacortes,Tue,23:00,no_sailing_in_guide
+1,Anacortes,Wed,23:00,no_sailing_in_guide
+1,Anacortes,Thu,23:00,no_sailing_in_guide
+1,Anacortes,Fri,23:00,UF
+1,Anacortes,Sat,23:00,no_sailing_in_guide
+1,Anacortes,Sun,23:00,no_sailing_in_guide
+13,Lopez Island,Mon,06:15,OF
+13,Lopez Island,Tue,06:15,LF
+13,Lopez Island,Wed,06:15,LF
+13,Lopez Island,Thu,06:15,OF
+13,Lopez Island,Fri,06:15,SF
+13,Lopez Island,Sat,06:15,SF
+13,Lopez Island,Sun,06:15,SF
+13,Lopez Island,Mon,07:50,UF
+13,Lopez Island,Tue,07:50,SF
+13,Lopez Island,Wed,07:50,UF
+13,Lopez Island,Thu,07:50,UF
+13,Lopez Island,Fri,07:50,UF
+13,Lopez Island,Sat,07:50,UF
+13,Lopez Island,Sun,07:50,UF
+13,Lopez Island,Mon,10:45,OF
+13,Lopez Island,Tue,10:45,OF
+13,Lopez Island,Wed,10:45,OF
+13,Lopez Island,Thu,10:45,SF
+13,Lopez Island,Fri,10:45,OF
+13,Lopez Island,Sat,10:45,SF
+13,Lopez Island,Sun,10:45,OF
+13,Lopez Island,Mon,14:40,LF
+13,Lopez Island,Tue,14:40,OF
+13,Lopez Island,Wed,14:40,LF
+13,Lopez Island,Thu,14:40,OF
+13,Lopez Island,Fri,14:40,LF
+13,Lopez Island,Sat,14:40,LF
+13,Lopez Island,Sun,14:40,LF
+13,Lopez Island,Mon,18:35,UF
+13,Lopez Island,Tue,18:35,UF
+13,Lopez Island,Wed,18:35,UF
+13,Lopez Island,Thu,18:35,UF
+13,Lopez Island,Fri,18:35,UF
+13,Lopez Island,Sat,18:35,UF
+13,Lopez Island,Sun,18:35,SF
+13,Lopez Island,Mon,20:10,UF
+13,Lopez Island,Tue,20:10,no_sailing_in_guide
+13,Lopez Island,Wed,20:10,no_sailing_in_guide
+13,Lopez Island,Thu,20:10,UF
+13,Lopez Island,Fri,20:10,UF
+13,Lopez Island,Sat,20:10,UF
+13,Lopez Island,Sun,20:10,UF
+13,Lopez Island,Mon,23:20,UF
+13,Lopez Island,Tue,23:20,UF
+13,Lopez Island,Wed,23:20,UF
+13,Lopez Island,Thu,23:20,UF
+13,Lopez Island,Fri,23:20,UF
+13,Lopez Island,Sat,23:20,UF
+13,Lopez Island,Sun,23:20,UF
+18,Shaw Island,Mon,07:20,UF
+18,Shaw Island,Tue,07:20,UF
+18,Shaw Island,Wed,07:20,UF
+18,Shaw Island,Thu,07:20,UF
+18,Shaw Island,Fri,07:20,UF
+18,Shaw Island,Sat,07:20,UF
+18,Shaw Island,Sun,07:20,UF
+18,Shaw Island,Mon,09:05,UF
+18,Shaw Island,Tue,09:05,UF
+18,Shaw Island,Wed,09:05,UF
+18,Shaw Island,Thu,09:05,UF
+18,Shaw Island,Fri,09:05,UF
+18,Shaw Island,Sat,09:05,UF
+18,Shaw Island,Sun,09:05,UF
+18,Shaw Island,Mon,12:30,LF
+18,Shaw Island,Tue,12:30,SF
+18,Shaw Island,Wed,12:30,SF
+18,Shaw Island,Thu,12:30,OF
+18,Shaw Island,Fri,12:30,SF
+18,Shaw Island,Sat,12:30,SF
+18,Shaw Island,Sun,12:30,LF
+18,Shaw Island,Mon,17:40,SF
+18,Shaw Island,Tue,17:40,SF
+18,Shaw Island,Wed,17:40,SF
+18,Shaw Island,Thu,17:40,LF
+18,Shaw Island,Fri,17:40,SF
+18,Shaw Island,Sat,17:40,SF
+18,Shaw Island,Sun,17:40,LF
+18,Shaw Island,Mon,20:50,UF
+18,Shaw Island,Tue,20:50,UF
+18,Shaw Island,Wed,20:50,UF
+18,Shaw Island,Thu,20:50,UF
+18,Shaw Island,Fri,20:50,UF
+18,Shaw Island,Sat,20:50,UF
+18,Shaw Island,Sun,20:50,UF
+18,Shaw Island,Mon,22:55,UF
+18,Shaw Island,Tue,22:55,UF
+18,Shaw Island,Wed,22:55,UF
+18,Shaw Island,Thu,22:55,UF
+18,Shaw Island,Fri,22:55,UF
+18,Shaw Island,Sat,22:55,UF
+18,Shaw Island,Sun,22:55,UF
+15,Orcas Island,Mon,07:05,OF
+15,Orcas Island,Tue,07:05,OF
+15,Orcas Island,Wed,07:05,OF
+15,Orcas Island,Thu,07:05,OF
+15,Orcas Island,Fri,07:05,OF
+15,Orcas Island,Sat,07:05,LF
+15,Orcas Island,Sun,07:05,OF
+15,Orcas Island,Mon,08:50,UF
+15,Orcas Island,Tue,08:50,UF
+15,Orcas Island,Wed,08:50,UF
+15,Orcas Island,Thu,08:50,UF
+15,Orcas Island,Fri,08:50,UF
+15,Orcas Island,Sat,08:50,UF
+15,Orcas Island,Sun,08:50,UF
+15,Orcas Island,Mon,12:15,LF
+15,Orcas Island,Tue,12:15,OF
+15,Orcas Island,Wed,12:15,SF
+15,Orcas Island,Thu,12:15,SF
+15,Orcas Island,Fri,12:15,OF
+15,Orcas Island,Sat,12:15,OF
+15,Orcas Island,Sun,12:15,SF
+15,Orcas Island,Mon,14:20,LF
+15,Orcas Island,Tue,14:20,OF
+15,Orcas Island,Wed,14:20,LF
+15,Orcas Island,Thu,14:20,LF
+15,Orcas Island,Fri,14:20,LF
+15,Orcas Island,Sat,14:20,OF
+15,Orcas Island,Sun,14:20,LF
+15,Orcas Island,Mon,17:25,LF
+15,Orcas Island,Tue,17:25,LF
+15,Orcas Island,Wed,17:25,LF
+15,Orcas Island,Thu,17:25,LF
+15,Orcas Island,Fri,17:25,LF
+15,Orcas Island,Sat,17:25,LF
+15,Orcas Island,Sun,17:25,LF
+15,Orcas Island,Mon,21:25,UF
+15,Orcas Island,Tue,21:25,UF
+15,Orcas Island,Wed,21:25,UF
+15,Orcas Island,Thu,21:25,UF
+15,Orcas Island,Fri,21:25,UF
+15,Orcas Island,Sat,21:25,UF
+15,Orcas Island,Sun,21:25,SF
+15,Orcas Island,Mon,22:45,UF
+15,Orcas Island,Tue,22:45,UF
+15,Orcas Island,Wed,22:45,UF
+15,Orcas Island,Thu,22:45,UF
+15,Orcas Island,Fri,22:45,UF
+15,Orcas Island,Sat,22:45,SF
+15,Orcas Island,Sun,22:45,SF
+10,Friday Harbor,Mon,05:35,UF
+10,Friday Harbor,Tue,05:35,UF
+10,Friday Harbor,Wed,05:35,UF
+10,Friday Harbor,Thu,05:35,UF
+10,Friday Harbor,Fri,05:35,UF
+10,Friday Harbor,Sat,05:35,UF
+10,Friday Harbor,Sun,05:35,UF
+10,Friday Harbor,Mon,08:05,SF
+10,Friday Harbor,Tue,08:05,SF
+10,Friday Harbor,Wed,08:05,SF
+10,Friday Harbor,Thu,08:05,OF
+10,Friday Harbor,Fri,08:05,SF
+10,Friday Harbor,Sat,08:05,SF
+10,Friday Harbor,Sun,08:05,SF
+10,Friday Harbor,Mon,10:55,OF
+10,Friday Harbor,Tue,10:55,OF
+10,Friday Harbor,Wed,10:55,OF
+10,Friday Harbor,Thu,10:55,OF
+10,Friday Harbor,Fri,10:55,OF
+10,Friday Harbor,Sat,10:55,SF
+10,Friday Harbor,Sun,10:55,OF
+10,Friday Harbor,Mon,13:55,LF
+10,Friday Harbor,Tue,13:55,LF
+10,Friday Harbor,Wed,13:55,LF
+10,Friday Harbor,Thu,13:55,LF
+10,Friday Harbor,Fri,13:55,LF
+10,Friday Harbor,Sat,13:55,OF
+10,Friday Harbor,Sun,13:55,LF
+10,Friday Harbor,Mon,15:50,SF
+10,Friday Harbor,Tue,15:50,SF
+10,Friday Harbor,Wed,15:50,SF
+10,Friday Harbor,Thu,15:50,SF
+10,Friday Harbor,Fri,15:50,SF
+10,Friday Harbor,Sat,15:50,SF
+10,Friday Harbor,Sun,15:50,SF
+10,Friday Harbor,Mon,18:35,UF
+10,Friday Harbor,Tue,18:35,UF
+10,Friday Harbor,Wed,18:35,UF
+10,Friday Harbor,Thu,18:35,UF
+10,Friday Harbor,Fri,18:35,SF
+10,Friday Harbor,Sat,18:35,SF
+10,Friday Harbor,Sun,18:35,SF
+10,Friday Harbor,Mon,21:50,UF
+10,Friday Harbor,Tue,21:50,UF
+10,Friday Harbor,Wed,21:50,UF
+10,Friday Harbor,Thu,21:50,UF
+10,Friday Harbor,Fri,21:50,UF
+10,Friday Harbor,Sat,21:50,UF
+10,Friday Harbor,Sun,21:50,UF

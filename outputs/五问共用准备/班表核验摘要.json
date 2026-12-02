@@ -1,0 +1,31 @@
+{
+  "source_sha256": "527b6761abae3ab4cbf57da79dfdd950ad79e1e049d6e5bac9258928962e4db3",
+  "feed_version": "PDT: 07-Aug-2026 10:50",
+  "reference_start": "2026-08-21T00:00:00-07:00",
+  "reference_end_exclusive": "2026-08-25T00:00:00-07:00",
+  "contest_reference_start": "2027-08-20T00:00:00-07:00",
+  "terminals": [
+    "1",
+    "10",
+    "13",
+    "15",
+    "18"
+  ],
+  "vessels": {
+    "2": "Chelan",
+    "33": "Tillikum",
+    "38": "Yakima",
+    "69": "Samish"
+  },
+  "od_records": 492,
+  "kept_physical_segments": 288,
+  "identified_through_records": 204,
+  "departures_by_calendar_date": {
+    "2026-08-21": 73,
+    "2026-08-22": 73,
+    "2026-08-23": 68,
+    "2026-08-24": 73
+  },
+  "continuity_gaps": 7,
+  "published_examples_matched": 10
+}

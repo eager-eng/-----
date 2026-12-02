@@ -1,0 +1,269 @@
+{
+  "count_basis": "published GTFS schedule; blocks are not proof of physical or emergency availability",
+  "network_terminal_count": 19,
+  "network_raw_blocks_by_calendar_date": {
+    "2026-08-21": [
+      "1",
+      "15",
+      "17",
+      "18",
+      "19",
+      "2",
+      "25",
+      "30",
+      "32",
+      "33",
+      "37",
+      "38",
+      "52",
+      "65",
+      "66",
+      "69",
+      "74",
+      "75"
+    ],
+    "2026-08-22": [
+      "1",
+      "15",
+      "17",
+      "18",
+      "19",
+      "2",
+      "25",
+      "30",
+      "32",
+      "33",
+      "37",
+      "38",
+      "52",
+      "65",
+      "66",
+      "69",
+      "74",
+      "75"
+    ],
+    "2026-08-23": [
+      "1",
+      "15",
+      "17",
+      "18",
+      "19",
+      "2",
+      "25",
+      "30",
+      "32",
+      "33",
+      "37",
+      "38",
+      "52",
+      "65",
+      "66",
+      "69",
+      "74",
+      "75"
+    ],
+    "2026-08-24": [
+      "1",
+      "15",
+      "17",
+      "18",
+      "19",
+      "2",
+      "25",
+      "30",
+      "32",
+      "33",
+      "37",
+      "38",
+      "52",
+      "65",
+      "66",
+      "69",
+      "74",
+      "75"
+    ]
+  },
+  "network_undirected_ferry_only_components": [
+    [
+      "Anacortes",
+      "Friday Harbor",
+      "Lopez Island",
+      "Orcas Island",
+      "Shaw Island"
+    ],
+    [
+      "Coupeville",
+      "Port Townsend"
+    ],
+    [
+      "Edmonds",
+      "Kingston"
+    ],
+    [
+      "Clinton",
+      "Mukilteo"
+    ],
+    [
+      "Point Defiance",
+      "Tahlequah"
+    ],
+    [
+      "Fauntleroy",
+      "Southworth",
+      "Vashon Island"
+    ],
+    [
+      "Bainbridge Island",
+      "Bremerton",
+      "Seattle"
+    ]
+  ],
+  "windows": [
+    {
+      "start_local": "2026-08-21T00:00:00-07:00",
+      "end_local_exclusive_for_departures": "2026-08-25T00:00:00-07:00",
+      "subnetwork_legs_departing": 287,
+      "boundaries": [
+        {
+          "boundary_local": "2026-08-21T00:00:00-07:00",
+          "subnetwork_crossing_legs": [
+            {
+              "trip_id": "13190820266",
+              "vessel": "Yakima",
+              "from_stop": "13",
+              "to_stop": "1",
+              "departure": "2026-08-20T23:20:00-07:00",
+              "arrival": "2026-08-21T00:05:00-07:00"
+            }
+          ],
+          "network_crossing_raw_gtfs_blocks": [
+            "19",
+            "25",
+            "32",
+            "38",
+            "74"
+          ]
+        },
+        {
+          "boundary_local": "2026-08-22T00:00:00-07:00",
+          "subnetwork_crossing_legs": [
+            {
+              "trip_id": "11090821267",
+              "vessel": "Tillikum",
+              "from_stop": "1",
+              "to_stop": "10",
+              "departure": "2026-08-21T23:00:00-07:00",
+              "arrival": "2026-08-22T00:25:00-07:00"
+            },
+            {
+              "trip_id": "13190821266",
+              "vessel": "Yakima",
+              "from_stop": "13",
+              "to_stop": "1",
+              "departure": "2026-08-21T23:20:00-07:00",
+              "arrival": "2026-08-22T00:05:00-07:00"
+            }
+          ],
+          "network_crossing_raw_gtfs_blocks": [
+            "19",
+            "25",
+            "32",
+            "33",
+            "38",
+            "74"
+          ]
+        },
+        {
+          "boundary_local": "2026-08-23T00:00:00-07:00",
+          "subnetwork_crossing_legs": [
+            {
+              "trip_id": "13190822266",
+              "vessel": "Yakima",
+              "from_stop": "13",
+              "to_stop": "1",
+              "departure": "2026-08-22T23:20:00-07:00",
+              "arrival": "2026-08-23T00:05:00-07:00"
+            }
+          ],
+          "network_crossing_raw_gtfs_blocks": [
+            "19",
+            "25",
+            "38",
+            "74"
+          ]
+        },
+        {
+          "boundary_local": "2026-08-24T00:00:00-07:00",
+          "subnetwork_crossing_legs": [
+            {
+              "trip_id": "13190823266",
+              "vessel": "Yakima",
+              "from_stop": "13",
+              "to_stop": "1",
+              "departure": "2026-08-23T23:20:00-07:00",
+              "arrival": "2026-08-24T00:05:00-07:00"
+            }
+          ],
+          "network_crossing_raw_gtfs_blocks": [
+            "19",
+            "25",
+            "38",
+            "74"
+          ]
+        },
+        {
+          "boundary_local": "2026-08-25T00:00:00-07:00",
+          "subnetwork_crossing_legs": [
+            {
+              "trip_id": "13190824266",
+              "vessel": "Yakima",
+              "from_stop": "13",
+              "to_stop": "1",
+              "departure": "2026-08-24T23:20:00-07:00",
+              "arrival": "2026-08-25T00:05:00-07:00"
+            }
+          ],
+          "network_crossing_raw_gtfs_blocks": [
+            "19",
+            "25",
+            "32",
+            "38",
+            "74"
+          ]
+        }
+      ]
+    },
+    {
+      "start_local": "2026-08-21T03:00:00-07:00",
+      "end_local_exclusive_for_departures": "2026-08-25T03:00:00-07:00",
+      "subnetwork_legs_departing": 287,
+      "boundaries": [
+        {
+          "boundary_local": "2026-08-21T03:00:00-07:00",
+          "subnetwork_crossing_legs": [],
+          "network_crossing_raw_gtfs_blocks": []
+        },
+        {
+          "boundary_local": "2026-08-22T03:00:00-07:00",
+          "subnetwork_crossing_legs": [],
+          "network_crossing_raw_gtfs_blocks": []
+        },
+        {
+          "boundary_local": "2026-08-23T03:00:00-07:00",
+          "subnetwork_crossing_legs": [],
+          "network_crossing_raw_gtfs_blocks": []
+        },
+        {
+          "boundary_local": "2026-08-24T03:00:00-07:00",
+          "subnetwork_crossing_legs": [],
+          "network_crossing_raw_gtfs_blocks": []
+        },
+        {
+          "boundary_local": "2026-08-25T03:00:00-07:00",
+          "subnetwork_crossing_legs": [],
+          "network_crossing_raw_gtfs_blocks": []
+        }
+      ]
+    }
+  ]
+}

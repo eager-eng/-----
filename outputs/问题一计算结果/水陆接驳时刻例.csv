@@ -1,0 +1,2 @@
+﻿port,ferry_arrival,bus_departure,transfer_minutes_assumed,slack_minutes,assumed_arrival_delay_minutes,miss_under_assumption,passenger_miss_count
+Anacortes,08:35,09:00,12,13,15,True,unknown_no_observed_joint_demand

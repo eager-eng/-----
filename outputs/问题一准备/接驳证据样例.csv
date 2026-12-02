@@ -1,0 +1,4 @@
+reference_date,transfer_at,inbound_description,arrival_local,onward_description,departure_local,scheduled_margin_minutes,status
+2026-08-21,Friday Harbor,Samish from Anacortes,05:10,Tillikum to Lopez,05:50,40,physical_schedule_candidate_only
+2026-08-21,Friday Harbor,Samish from Anacortes,05:10,Samish onward to Lopez,05:35,25,same_vessel_through_not_transfer
+2026-08-21,Anacortes,Chelan from Shaw,08:35,Skagit Transit Route 410 weekday timetable,09:00,25,road_timetable_example_not_confirmed_dated_passenger_connection

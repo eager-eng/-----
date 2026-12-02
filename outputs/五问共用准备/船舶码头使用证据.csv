@@ -1,0 +1,21 @@
+﻿block_id,vessel,vessel_class,stop_id,terminal,scheduled_departures,scheduled_arrivals,terminal_evidence,terminal_design_use_category,design_evidence,verified_slip_id,specific_slip_compatibility_status
+2,Chelan,Issaquah,1,Anacortes,24,20,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+2,Chelan,Issaquah,10,Friday Harbor,4,4,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+2,Chelan,Issaquah,13,Lopez Island,16,16,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+2,Chelan,Issaquah,15,Orcas Island,12,16,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+2,Chelan,Issaquah,18,Shaw Island,16,16,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+33,Tillikum,Evergreen State,1,Anacortes,1,1,scheduled_call,II,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+33,Tillikum,Evergreen State,10,Friday Harbor,20,20,scheduled_call,II,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+33,Tillikum,Evergreen State,13,Lopez Island,22,22,scheduled_call,II,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+33,Tillikum,Evergreen State,15,Orcas Island,22,22,scheduled_call,II,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+33,Tillikum,Evergreen State,18,Shaw Island,22,22,scheduled_call,II,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+38,Yakima,Super,1,Anacortes,20,20,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+38,Yakima,Super,10,Friday Harbor,16,16,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+38,Yakima,Super,13,Lopez Island,16,16,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+38,Yakima,Super,15,Orcas Island,4,4,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+38,Yakima,Super,18,Shaw Island,4,4,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+69,Samish,Olympic,1,Anacortes,24,24,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+69,Samish,Olympic,10,Friday Harbor,8,8,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+69,Samish,Olympic,13,Lopez Island,8,8,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+69,Samish,Olympic,15,Orcas Island,12,12,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
+69,Samish,Olympic,18,Shaw Island,16,16,scheduled_call,I,WSF TDM M 3082.06 Exhibit 330-5,,unverified
