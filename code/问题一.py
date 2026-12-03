@@ -596,6 +596,9 @@ class Simulation:
             return math.floor(cv*self.params.downstream_hold)
         return 0
 
+    def record_capacity_refusal(self, leg, party, units, reason):
+        self.refused_by_port[leg.origin] += units*party.cohort.size
+
     def depart(self, leg, t):
         cp,cv = self.capacity(leg)
         carry_p = sum(p.count*p.cohort.size for p in self.onboard[leg.ship])
@@ -697,7 +700,7 @@ class Simulation:
                 if mode=="car":
                     reasons[reason+"_vehicles"] += remaining
                 if in_window and reason in {"pax","vehicle","both"}:
-                    self.refused_by_port[leg.origin] += remaining*size
+                    self.record_capacity_refusal(leg,p,remaining,reason)
                     if first:
                         self.first_refused[mode,"people"] += remaining*size
                         self.first_refused[mode,"units"] += remaining
@@ -754,6 +757,7 @@ class Simulation:
             t,_,_,kind,data = heapq.heappop(self.events)
             if t>self.end:
                 break
+            self.event_time = t
             if kind=="entry":
                 self.enter(data,t)
             elif kind=="arrival":
@@ -766,7 +770,7 @@ class Simulation:
                 self.begin_wait(p,t,continuation)
             elif kind=="snapshot":
                 self.observe_boundary()
-            else:
+            elif kind=="patience":
                 p,token = data
                 if p.state=="waiting" and p.wait_token==token:
                     self.end_wait(p,t,p.count)
@@ -774,6 +778,8 @@ class Simulation:
                     p.wait += t-p.ready
                     p.window_wait += max(0,t-max(p.ready,self.start))
                     p.completion = t
+            else:
+                self.extra_event(t, kind, data)
             for unit in ("people","cars"):
                 assert sum(self.counts[s,unit] for s in STATES)==self.entered[unit]
             self.checks["conservation_events"] += 1
@@ -786,6 +792,9 @@ class Simulation:
                 p.wait += self.end-p.ready
                 p.window_wait += self.end-max(p.ready,self.start)
         return self
+
+    def extra_event(self, t, kind, data):
+        raise ValueError(f"Unknown event {kind} at {t}")
 
     def relevant(self):
         return [p for p in self.parties if p.completion is None or p.completion >= self.start]

@@ -1,0 +1,5 @@
+﻿metric,zero,full,change,phi_T,phi_Y,phi_B,phi_C,dual_ship_interaction,dual_ship_given_berth_demand,fleet_berth_interaction,fleet_berth_given_demand,total_group_interaction
+common_wait_person_min,2010150,5569565,3559415,782702.5,1964708.3333333333,711468.3333333334,100535.83333333333,188705,188705,30070,153725,175920
+common_unfinished,533,533,0,0.0,0.0,0.0,0.0,0,0,0,0,0
+all_wait_person_min,2071010,5711705,3640695,782702.5,1971343.3333333333,735460.8333333334,151188.33333333334,188705,188705,30070,163595,233885
+all_capacity_refused_people,955,7097,6142,188.0,4189.5,1320.0,444.5,0,0,76,427,764
