@@ -1,0 +1,26 @@
+﻿scenario,kind,status,note,reference_hours,candidate_hours,saved_hours,reference_completed,candidate_completed,reference_abandoned,candidate_abandoned,delta_missed,candidate_halfday_void
+demand_080,fixed_demand,replayed,,60470.083333333336,53961.55,6508.533333333333,26629,26629,0,0,60,26
+demand_120,fixed_demand,replayed,,167298.5,136503.51666666666,30794.983333333337,38625,39888,0,0,89,26
+patience_120,fixed_demand,replayed,,34303.333333333336,32711.15,1592.1833333333343,27091,27818,6249,5522,72,26
+patience_240,fixed_demand,replayed,,47212.75,43576.8,3635.949999999997,28791,29357,4509,3943,77,26
+tide_daypeaks,fixed_demand,replayed,,102401.25,88962.61666666667,13438.633333333331,33396,33701,0,0,76,26
+tier_daypeaks,fixed_demand,replayed,,107483.83333333333,92728.86666666667,14754.96666666666,33802,33893,0,0,79,26
+anacortes_early,fixed_resources,fixed_calendar_not_certified,,80623.08333333333,,,33288,,,,,
+anacortes_early,bounded_replan,replayed,Restricted scenario-specific candidate library,80623.08333333333,80623.08333333333,0.0,33288,33288,0,0,0,27
+lopez_single,fixed_resources,fixed_calendar_not_certified,,236211.5,,,25071,,,,,
+lopez_single,bounded_replan,no_admissible_portfolio,2,236211.5,,,25071,,,,,
+clearance_3,fixed_resources,fixed_calendar_not_certified,,95341.83333333333,,,33288,,,,,
+clearance_3,bounded_replan,replayed,Restricted scenario-specific candidate library,95341.83333333333,95341.83333333333,0.0,33288,33288,0,0,0,27
+restricted_mooring,fixed_resources,fixed_calendar_not_certified,,318427.9166666667,,,30311,,,,,
+restricted_mooring,bounded_replan,no_admissible_portfolio,2,318427.9166666667,,,30311,,,,,
+turn_3,fixed_resources,fixed_calendar_not_certified,,95195.08333333333,,,33288,,,,,
+turn_3,bounded_replan,replayed,Restricted scenario-specific candidate library,95195.08333333333,94873.66666666667,321.41666666665697,33288,33288,0,0,6,27
+turn_5,fixed_resources,fixed_calendar_not_certified,,95195.08333333333,,,33288,,,,,
+turn_5,bounded_replan,replayed,Restricted scenario-specific candidate library,95195.08333333333,94873.66666666667,321.41666666665697,33288,33288,0,0,6,27
+sailing_110_new_legs,fixed_resources,fixed_calendar_not_certified,,95195.08333333333,,,33288,,,,,
+sailing_110_new_legs,bounded_replan,replayed,Restricted scenario-specific candidate library,95195.08333333333,95195.08333333333,0.0,33288,33288,0,0,0,27
+crew_budget_15,fixed_resources,fixed_calendar_not_certified,,95195.08333333333,,,33288,,,,,
+crew_budget_15,bounded_replan,replayed,Restricted scenario-specific candidate library,95195.08333333333,95195.08333333333,0.0,33288,33288,0,0,0,27
+strict_fit,fixed_resources,fixed_calendar_not_certified,,95195.08333333333,,,33288,,,,,
+strict_fit,bounded_replan,replayed,Restricted scenario-specific candidate library,95195.08333333333,95195.08333333333,0.0,33288,33288,0,0,0,27
+closure_notice,staged_information,replayed,Day 2 chosen with outage-only model; published prefix locked at the berth notice,95195.08333333333,100465.45,-5270.366666666669,33288,32978,0,0,51,27

@@ -1,0 +1,15 @@
+﻿strategy,threshold,status,new_people,new_cars,completed,completed_cars,completion_rate,waiting,in_transit,abandoned,unknown,uncompleted,person_hours,vehicle_hours,journey_hours,p90,missed,refused_events,refused_vehicle_events,first_vehicle_refused,first_vehicle_attempted,sailed,recovered_reference,new_legs,lost_s0,changed_public_legs,empty_minutes,checks,capacity_violations,berth_visits,resource_conflicts,ships,worst_gap_min,daily_floor_deficits,halfday_void,worst_community_gap_rate,main_wait_probe_min,witness_day,witness_origin,witness_destination,witness_mode,lower_bound_gap
+A,inf,verified,33821,12999,33288,12785,0.9842405605984448,167,366,0,0,533,84166.78333333334,35501.416666666664,123789.53333333334,460,325,5466,2744,2294,12993,239,8,13,22,46,305,8987,0,425,0,4,960,0,32,0.16666666666666666,90.86568123393316,,,,,
+A,360,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+A,300,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+A,270,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+A,240,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+A,210,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+A,180,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+B,inf,verified,33821,12999,33288,12785,0.9842405605984448,167,366,0,0,533,83727.7,34473.78333333333,123328.66666666667,450,310,5796,2868,2162,12993,248,8,6,6,37,305,8967,0,436,0,4,960,0,26,0.11864406779661017,103.82455012853471,,,,,
+B,360,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+B,300,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+B,270,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+B,240,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+B,210,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960
+B,180,optimistic_union_infeasible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,10,13,car,960

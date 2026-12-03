@@ -1,0 +1,2670 @@
+{
+  "recommended": "B",
+  "elapsed_seconds": 149.6880000000001,
+  "alternatives": [
+    {
+      "scenario": "S0",
+      "new_people": 33821,
+      "new_cars": 12999,
+      "completed": 33288,
+      "completed_cars": 12785,
+      "completion_rate": 0.9842405605984448,
+      "waiting": 167,
+      "in_transit": 366,
+      "abandoned": 0,
+      "unknown": 0,
+      "uncompleted": 533,
+      "person_hours": 95195.08333333333,
+      "vehicle_hours": 39304.333333333336,
+      "journey_hours": 134661.5,
+      "p90": 515,
+      "missed": 234,
+      "refused_events": 7097,
+      "refused_vehicle_events": 3507,
+      "first_vehicle_refused": 2695,
+      "first_vehicle_attempted": 12993,
+      "sailed": 240,
+      "recovered_reference": 0,
+      "new_legs": 0,
+      "lost_s0": 0,
+      "changed_public_legs": 0,
+      "empty_minutes": 305,
+      "checks": 8954,
+      "capacity_violations": 0,
+      "berth_visits": 426,
+      "resource_conflicts": 0,
+      "ships": 4,
+      "worst_gap_min": 960,
+      "daily_floor_deficits": 0,
+      "halfday_void": 27,
+      "worst_community_gap_rate": 0.13333333333333333,
+      "main_wait_probe_min": 112.19151670951157,
+      "options": "reference"
+    },
+    {
+      "scenario": "S0+",
+      "new_people": 33821,
+      "new_cars": 12999,
+      "completed": 33288,
+      "completed_cars": 12785,
+      "completion_rate": 0.9842405605984448,
+      "waiting": 167,
+      "in_transit": 366,
+      "abandoned": 0,
+      "unknown": 0,
+      "uncompleted": 533,
+      "person_hours": 92070.08333333333,
+      "vehicle_hours": 37805.75,
+      "journey_hours": 131589.58333333334,
+      "p90": 515,
+      "missed": 229,
+      "refused_events": 6558,
+      "refused_vehicle_events": 3247,
+      "first_vehicle_refused": 2473,
+      "first_vehicle_attempted": 12993,
+      "sailed": 241,
+      "recovered_reference": 1,
+      "new_legs": 0,
+      "lost_s0": 0,
+      "changed_public_legs": 12,
+      "empty_minutes": 390,
+      "checks": 8962,
+      "capacity_violations": 0,
+      "berth_visits": 428,
+      "resource_conflicts": 0,
+      "ships": 4,
+      "worst_gap_min": 960,
+      "daily_floor_deficits": 0,
+      "halfday_void": 27,
+      "worst_community_gap_rate": 0.13333333333333333,
+      "main_wait_probe_min": 111.4620822622108,
+      "options": "C2 C2 C2 C2"
+    },
+    {
+      "scenario": "A",
+      "new_people": 33821,
+      "new_cars": 12999,
+      "completed": 33288,
+      "completed_cars": 12785,
+      "completion_rate": 0.9842405605984448,
+      "waiting": 167,
+      "in_transit": 366,
+      "abandoned": 0,
+      "unknown": 0,
+      "uncompleted": 533,
+      "person_hours": 84166.78333333334,
+      "vehicle_hours": 35501.416666666664,
+      "journey_hours": 123789.53333333334,
+      "p90": 460,
+      "missed": 325,
+      "refused_events": 5466,
+      "refused_vehicle_events": 2744,
+      "first_vehicle_refused": 2294,
+      "first_vehicle_attempted": 12993,
+      "sailed": 239,
+      "recovered_reference": 8,
+      "new_legs": 13,
+      "lost_s0": 22,
+      "changed_public_legs": 46,
+      "empty_minutes": 305,
+      "checks": 8987,
+      "capacity_violations": 0,
+      "berth_visits": 425,
+      "resource_conflicts": 0,
+      "ships": 4,
+      "worst_gap_min": 960,
+      "daily_floor_deficits": 0,
+      "halfday_void": 32,
+      "worst_community_gap_rate": 0.16666666666666666,
+      "main_wait_probe_min": 90.86568123393316,
+      "options": "C3 C4 C3 C4 C2 C4"
+    },
+    {
+      "scenario": "B",
+      "new_people": 33821,
+      "new_cars": 12999,
+      "completed": 33288,
+      "completed_cars": 12785,
+      "completion_rate": 0.9842405605984448,
+      "waiting": 167,
+      "in_transit": 366,
+      "abandoned": 0,
+      "unknown": 0,
+      "uncompleted": 533,
+      "person_hours": 83727.7,
+      "vehicle_hours": 34473.78333333333,
+      "journey_hours": 123328.66666666667,
+      "p90": 450,
+      "missed": 310,
+      "refused_events": 5796,
+      "refused_vehicle_events": 2868,
+      "first_vehicle_refused": 2162,
+      "first_vehicle_attempted": 12993,
+      "sailed": 248,
+      "recovered_reference": 8,
+      "new_legs": 6,
+      "lost_s0": 6,
+      "changed_public_legs": 37,
+      "empty_minutes": 305,
+      "checks": 8967,
+      "capacity_violations": 0,
+      "berth_visits": 436,
+      "resource_conflicts": 0,
+      "ships": 4,
+      "worst_gap_min": 960,
+      "daily_floor_deficits": 0,
+      "halfday_void": 26,
+      "worst_community_gap_rate": 0.11864406779661017,
+      "main_wait_probe_min": 103.82455012853471,
+      "options": "C2 C2 C2 C2"
+    },
+    {
+      "scenario": "R",
+      "new_people": 33821,
+      "new_cars": 12999,
+      "completed": 33288,
+      "completed_cars": 12785,
+      "completion_rate": 0.9842405605984448,
+      "waiting": 167,
+      "in_transit": 366,
+      "abandoned": 0,
+      "unknown": 0,
+      "uncompleted": 533,
+      "person_hours": 83727.7,
+      "vehicle_hours": 34473.78333333333,
+      "journey_hours": 123328.66666666667,
+      "p90": 450,
+      "missed": 310,
+      "refused_events": 5796,
+      "refused_vehicle_events": 2868,
+      "first_vehicle_refused": 2162,
+      "first_vehicle_attempted": 12993,
+      "sailed": 248,
+      "recovered_reference": 8,
+      "new_legs": 6,
+      "lost_s0": 6,
+      "changed_public_legs": 37,
+      "empty_minutes": 305,
+      "checks": 8967,
+      "capacity_violations": 0,
+      "berth_visits": 436,
+      "resource_conflicts": 0,
+      "ships": 4,
+      "worst_gap_min": 960,
+      "daily_floor_deficits": 0,
+      "halfday_void": 26,
+      "worst_community_gap_rate": 0.11864406779661017,
+      "main_wait_probe_min": 103.82455012853471,
+      "options": "C2 C2 C2 C2"
+    }
+  ],
+  "verified_unique_plans": 112,
+  "raw_column_counts": [
+    357,
+    218,
+    199,
+    344
+  ],
+  "interventions": 70,
+  "optimizer": [
+    {
+      "experiment": "S0+_initial",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -830.4767764099773,
+      "bound": -830.4767764099773,
+      "gap": 0.0,
+      "variables": 789,
+      "constraints": 1160,
+      "actual_wait": 92126.66666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "S0+_initial",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -829.8663281387755,
+      "bound": -829.8663281387755,
+      "gap": 0.0,
+      "variables": 789,
+      "constraints": 1161,
+      "actual_wait": 92157.83333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "S0+_initial",
+      "candidate": 3,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -828.3258374630385,
+      "bound": -829.0960828009072,
+      "gap": 0.0009298820621456912,
+      "variables": 789,
+      "constraints": 1162,
+      "actual_wait": 92083.91666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "S0+_initial",
+      "candidate": 4,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -827.7153891918367,
+      "bound": -827.7153891918367,
+      "gap": 0.0,
+      "variables": 789,
+      "constraints": 1163,
+      "actual_wait": 92115.08333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "S0+_initial",
+      "candidate": 5,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -827.0235997024944,
+      "bound": -827.0235997024944,
+      "gap": 0.0,
+      "variables": 789,
+      "constraints": 1164,
+      "actual_wait": 92070.08333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "S0+_initial",
+      "candidate": 6,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -827.0235997024944,
+      "bound": -827.0235997024944,
+      "gap": 0.0,
+      "variables": 789,
+      "constraints": 1165,
+      "actual_wait": 92117.16666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_joint",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2424.943882514104,
+      "bound": -2424.943882514104,
+      "gap": 0.0,
+      "variables": 5138,
+      "constraints": 7190,
+      "actual_wait": 84320.36666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_joint",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2414.898483827483,
+      "bound": -2414.9455824058655,
+      "gap": 1.9503336764721113e-05,
+      "variables": 5138,
+      "constraints": 7191,
+      "actual_wait": 84166.78333333334,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_joint",
+      "candidate": 3,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2411.0397795626304,
+      "bound": -2411.0397795626304,
+      "gap": 0.0,
+      "variables": 5138,
+      "constraints": 7192,
+      "actual_wait": 83094.61666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_phase1",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2190.6260695299775,
+      "bound": -2190.6260695299775,
+      "gap": 0.0,
+      "variables": 1545,
+      "constraints": 1816,
+      "actual_wait": 87011.33333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_phase1",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2185.87580597805,
+      "bound": -2185.87580597805,
+      "gap": 0.0,
+      "variables": 1545,
+      "constraints": 1817,
+      "actual_wait": 87125.06666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_phase3",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2160.601344653424,
+      "bound": -2160.601344653424,
+      "gap": 0.0,
+      "variables": 2516,
+      "constraints": 3645,
+      "actual_wait": 97417.78333333334,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_phase3",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2159.956086349569,
+      "bound": -2159.956086349569,
+      "gap": 0.0,
+      "variables": 2516,
+      "constraints": 3646,
+      "actual_wait": 97205.91666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_phase4",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2233.930286133152,
+      "bound": -2233.930286133152,
+      "gap": 0.0,
+      "variables": 2584,
+      "constraints": 3594,
+      "actual_wait": 89753.48333333334,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_phase4",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2228.3918950741045,
+      "bound": -2228.3918950741045,
+      "gap": 0.0,
+      "variables": 2584,
+      "constraints": 3595,
+      "actual_wait": 96520.81666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_joint",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2566.8965746675735,
+      "bound": -2566.896574667574,
+      "gap": 0.0,
+      "variables": 4421,
+      "constraints": 6473,
+      "actual_wait": 85514.4,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_joint",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2564.5961084689343,
+      "bound": -2564.824014522068,
+      "gap": 8.886625554061434e-05,
+      "variables": 4421,
+      "constraints": 6474,
+      "actual_wait": 83788.86666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_joint",
+      "candidate": 3,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2564.27550044263,
+      "bound": -2564.27550044263,
+      "gap": 0.0,
+      "variables": 4421,
+      "constraints": 6475,
+      "actual_wait": 84504.88333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_phase1",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2500.0833039333334,
+      "bound": -2500.0833039333334,
+      "gap": 0.0,
+      "variables": 1024,
+      "constraints": 1295,
+      "actual_wait": 96134.51666666666,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_phase1",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2499.8846761514737,
+      "bound": -2499.8846761514737,
+      "gap": 0.0,
+      "variables": 1024,
+      "constraints": 1296,
+      "actual_wait": 95392.33333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_phase3",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2541.707187449342,
+      "bound": -2541.707187449342,
+      "gap": 0.0,
+      "variables": 2039,
+      "constraints": 3168,
+      "actual_wait": 113771.85,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_phase3",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2540.0126999600907,
+      "bound": -2540.0126999600907,
+      "gap": 0.0,
+      "variables": 2039,
+      "constraints": 3169,
+      "actual_wait": 112638.11666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_phase4",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2510.475390425034,
+      "bound": -2510.4753904250338,
+      "gap": 0.0,
+      "variables": 2019,
+      "constraints": 3029,
+      "actual_wait": 89624.75,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_phase4",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2509.5404055452154,
+      "bound": -2509.5404055452154,
+      "gap": 0.0,
+      "variables": 2019,
+      "constraints": 3030,
+      "actual_wait": 90435.08333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_stitched1",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2240.381022918277,
+      "bound": -2240.381022918277,
+      "gap": 0.0,
+      "variables": 1259,
+      "constraints": 1451,
+      "actual_wait": 86350.58333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_stitched1",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2235.630759366349,
+      "bound": -2235.630759366349,
+      "gap": 0.0,
+      "variables": 1259,
+      "constraints": 1452,
+      "actual_wait": 86464.31666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_stitched1",
+      "candidate": 3,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2214.966693516916,
+      "bound": -2214.9666935169166,
+      "gap": 0.0,
+      "variables": 1259,
+      "constraints": 1453,
+      "actual_wait": 86339.66666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_stitched2",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2190.6260695299775,
+      "bound": -2190.6260695299775,
+      "gap": 0.0,
+      "variables": 1246,
+      "constraints": 1436,
+      "actual_wait": 87011.33333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_stitched2",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2185.87580597805,
+      "bound": -2185.87580597805,
+      "gap": 0.0,
+      "variables": 1246,
+      "constraints": 1437,
+      "actual_wait": 87125.06666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_stitched2",
+      "candidate": 3,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2165.211740128617,
+      "bound": -2165.211740128617,
+      "gap": 0.0,
+      "variables": 1246,
+      "constraints": 1438,
+      "actual_wait": 87000.41666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_stitched1",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2537.787819687347,
+      "bound": -2537.787819687347,
+      "gap": 0.0,
+      "variables": 761,
+      "constraints": 959,
+      "actual_wait": 93009.51666666666,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_stitched1",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2537.5891919054875,
+      "bound": -2537.5891919054875,
+      "gap": 0.0,
+      "variables": 761,
+      "constraints": 960,
+      "actual_wait": 92267.33333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_stitched1",
+      "candidate": 3,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2520.660189966712,
+      "bound": -2520.660189966712,
+      "gap": 0.0,
+      "variables": 761,
+      "constraints": 961,
+      "actual_wait": 92283.66666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_stitched2",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2500.0833039333334,
+      "bound": -2500.083303933332,
+      "gap": 0.0,
+      "variables": 754,
+      "constraints": 950,
+      "actual_wait": 96134.51666666666,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_stitched2",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2499.8846761514737,
+      "bound": -2499.8846761514724,
+      "gap": 0.0,
+      "variables": 754,
+      "constraints": 951,
+      "actual_wait": 95392.33333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_stitched2",
+      "candidate": 3,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2482.9556742126983,
+      "bound": -2482.9556742126983,
+      "gap": 0.0,
+      "variables": 754,
+      "constraints": 952,
+      "actual_wait": 95408.66666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_feedback1",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2298.070266200722,
+      "bound": -2298.070266200722,
+      "gap": 0.0,
+      "variables": 1569,
+      "constraints": 1765,
+      "actual_wait": 84141.95,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_feedback1",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2295.4050373463,
+      "bound": -2295.4050373463,
+      "gap": 0.0,
+      "variables": 1569,
+      "constraints": 1766,
+      "actual_wait": 83993.11666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_feedback3",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2284.874652169288,
+      "bound": -2284.874652169288,
+      "gap": 0.0,
+      "variables": 1800,
+      "constraints": 2297,
+      "actual_wait": 84040.93333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "A_feedback3",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2284.874652169288,
+      "bound": -2284.874652169288,
+      "gap": 0.0,
+      "variables": 1800,
+      "constraints": 2298,
+      "actual_wait": 84035.61666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_feedback1",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2432.0976745959183,
+      "bound": -2432.0976745959183,
+      "gap": 0.0,
+      "variables": 913,
+      "constraints": 1133,
+      "actual_wait": 83987.38333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_feedback1",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2429.646818069116,
+      "bound": -2429.6468180691154,
+      "gap": 0.0,
+      "variables": 913,
+      "constraints": 1134,
+      "actual_wait": 84005.96666666666,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_feedback3",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2441.4120512273016,
+      "bound": -2444.164419180201,
+      "gap": 0.0011273672346771028,
+      "variables": 1391,
+      "constraints": 2100,
+      "actual_wait": 83727.7,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_feedback3",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2443.836144741134,
+      "bound": -2444.164419180201,
+      "gap": 0.0001343275160953744,
+      "variables": 1391,
+      "constraints": 2101,
+      "actual_wait": 85088.15,
+      "actual_u": 533
+    },
+    {
+      "experiment": "B_feedback4",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2434.797390342857,
+      "bound": -2434.797390342857,
+      "gap": 0.0,
+      "variables": 971,
+      "constraints": 1278,
+      "actual_wait": 83654.78333333334,
+      "actual_u": 566
+    },
+    {
+      "experiment": "B_feedback4",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2434.053710355102,
+      "bound": -2434.053710355102,
+      "gap": 0.0,
+      "variables": 971,
+      "constraints": 1279,
+      "actual_wait": 83625.86666666667,
+      "actual_u": 567
+    },
+    {
+      "experiment": "A_H360",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "A_H300",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "A_H270",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "A_H240",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "A_H210",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "A_H180",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "B_H360",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "B_H300",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "B_H270",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "B_H240",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "B_H210",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "B_H180",
+      "status": "bounded_infeasible",
+      "witnesses": [
+        [
+          2,
+          "10",
+          "13",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "10",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "15",
+          "car",
+          960
+        ],
+        [
+          2,
+          "13",
+          "18",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "10",
+          "car",
+          960
+        ],
+        [
+          2,
+          "15",
+          "13",
+          "car",
+          960
+        ]
+      ]
+    },
+    {
+      "experiment": "C1_0_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2453.652915831202,
+      "bound": -2453.6529158312,
+      "gap": 0.0,
+      "variables": 778,
+      "constraints": 854
+    },
+    {
+      "experiment": "C1_0_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2444.641739200816,
+      "bound": -2444.641739200817,
+      "gap": 0.0,
+      "variables": 778,
+      "constraints": 855
+    },
+    {
+      "experiment": "C1_0_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2457.1727218533333,
+      "bound": -2457.1727218533324,
+      "gap": 0.0,
+      "variables": 792,
+      "constraints": 865
+    },
+    {
+      "experiment": "C1_0_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2453.552481991474,
+      "bound": -2453.552481991473,
+      "gap": 0.0,
+      "variables": 792,
+      "constraints": 866
+    },
+    {
+      "experiment": "C1_1_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2445.56946419356,
+      "bound": -2445.569464193558,
+      "gap": 0.0,
+      "variables": 799,
+      "constraints": 924
+    },
+    {
+      "experiment": "C1_1_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2441.8516105852154,
+      "bound": -2441.851610585216,
+      "gap": 0.0,
+      "variables": 799,
+      "constraints": 925
+    },
+    {
+      "experiment": "C1_1_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2453.6549227754194,
+      "bound": -2453.6549227754194,
+      "gap": 0.0,
+      "variables": 769,
+      "constraints": 876
+    },
+    {
+      "experiment": "C1_1_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2447.6960244334696,
+      "bound": -2447.6960244334696,
+      "gap": 0.0,
+      "variables": 769,
+      "constraints": 877
+    },
+    {
+      "experiment": "C1_1_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2438.3894558151474,
+      "bound": -2438.3894558151487,
+      "gap": 0.0,
+      "variables": 805,
+      "constraints": 854
+    },
+    {
+      "experiment": "C1_1_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2436.3610157335147,
+      "bound": -2436.361015733515,
+      "gap": 0.0,
+      "variables": 805,
+      "constraints": 855
+    },
+    {
+      "experiment": "C1_1_69",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 797,
+      "constraints": 914
+    },
+    {
+      "experiment": "C1_2_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2461.685920802177,
+      "bound": -2461.685920802175,
+      "gap": 0.0,
+      "variables": 760,
+      "constraints": 879
+    },
+    {
+      "experiment": "C1_2_2",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 760,
+      "constraints": 880
+    },
+    {
+      "experiment": "C1_2_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2471.0405827004083,
+      "bound": -2471.040582700409,
+      "gap": 0.0,
+      "variables": 770,
+      "constraints": 886
+    },
+    {
+      "experiment": "C1_2_33",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 770,
+      "constraints": 887
+    },
+    {
+      "experiment": "C1_2_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2458.2807617235376,
+      "bound": -2458.2807617235385,
+      "gap": 0.0,
+      "variables": 768,
+      "constraints": 848
+    },
+    {
+      "experiment": "C1_2_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2458.1127743076645,
+      "bound": -2458.1127743076654,
+      "gap": 0.0,
+      "variables": 768,
+      "constraints": 849
+    },
+    {
+      "experiment": "C1_2_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2458.3053026204084,
+      "bound": -2458.3053026204084,
+      "gap": 0.0,
+      "variables": 787,
+      "constraints": 932
+    },
+    {
+      "experiment": "C1_2_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2455.5528266279366,
+      "bound": -2455.552826627936,
+      "gap": 0.0,
+      "variables": 787,
+      "constraints": 933
+    },
+    {
+      "experiment": "C2_2_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2467.6470641751475,
+      "bound": -2467.6470641751475,
+      "gap": 0.0,
+      "variables": 798,
+      "constraints": 934
+    },
+    {
+      "experiment": "C2_2_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2467.1639335466666,
+      "bound": -2467.1639335466666,
+      "gap": 0.0,
+      "variables": 798,
+      "constraints": 935
+    },
+    {
+      "experiment": "C2_2_33",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 763,
+      "constraints": 880
+    },
+    {
+      "experiment": "C2_2_38",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 774,
+      "constraints": 875
+    },
+    {
+      "experiment": "C2_2_69",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 787,
+      "constraints": 936
+    },
+    {
+      "experiment": "C3_0_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2472.271005867483,
+      "bound": -2472.271005867483,
+      "gap": 0.0,
+      "variables": 826,
+      "constraints": 922
+    },
+    {
+      "experiment": "C3_0_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2460.4225004731975,
+      "bound": -2460.4225004731975,
+      "gap": 0.0,
+      "variables": 826,
+      "constraints": 923
+    },
+    {
+      "experiment": "C3_0_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2478.216804123628,
+      "bound": -2478.216804123628,
+      "gap": 0.0,
+      "variables": 762,
+      "constraints": 865
+    },
+    {
+      "experiment": "C3_0_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2475.571231007982,
+      "bound": -2475.571231007982,
+      "gap": 0.0,
+      "variables": 762,
+      "constraints": 866
+    },
+    {
+      "experiment": "C3_1_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2469.8513241935602,
+      "bound": -2469.8513241935602,
+      "gap": 0.0,
+      "variables": 796,
+      "constraints": 918
+    },
+    {
+      "experiment": "C3_1_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2467.6448038126077,
+      "bound": -2467.644803812605,
+      "gap": 0.0,
+      "variables": 796,
+      "constraints": 919
+    },
+    {
+      "experiment": "C3_1_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2432.875889561814,
+      "bound": -2432.8758895618143,
+      "gap": 0.0,
+      "variables": 777,
+      "constraints": 894
+    },
+    {
+      "experiment": "C3_1_33",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 777,
+      "constraints": 895
+    },
+    {
+      "experiment": "C3_1_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2463.3717036627663,
+      "bound": -2463.371703662768,
+      "gap": 0.0,
+      "variables": 814,
+      "constraints": 864
+    },
+    {
+      "experiment": "C3_1_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2450.7761769525623,
+      "bound": -2450.7761769525623,
+      "gap": 0.0,
+      "variables": 814,
+      "constraints": 865
+    },
+    {
+      "experiment": "C3_1_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2472.0030913199093,
+      "bound": -2472.0030913199093,
+      "gap": 0.0,
+      "variables": 761,
+      "constraints": 856
+    },
+    {
+      "experiment": "C3_1_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2471.9474366532427,
+      "bound": -2471.9474366532418,
+      "gap": 0.0,
+      "variables": 761,
+      "constraints": 857
+    },
+    {
+      "experiment": "C3_2_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2462.0395068175962,
+      "bound": -2462.0395068175953,
+      "gap": 0.0,
+      "variables": 804,
+      "constraints": 943
+    },
+    {
+      "experiment": "C3_2_2",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 804,
+      "constraints": 944
+    },
+    {
+      "experiment": "C3_2_33",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 769,
+      "constraints": 887
+    },
+    {
+      "experiment": "C3_2_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2470.267995064127,
+      "bound": -2470.2679950641277,
+      "gap": 0.0,
+      "variables": 770,
+      "constraints": 863
+    },
+    {
+      "experiment": "C3_2_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2469.477631624671,
+      "bound": -2469.477631624672,
+      "gap": 0.0,
+      "variables": 770,
+      "constraints": 864
+    },
+    {
+      "experiment": "C3_2_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2466.7047167177325,
+      "bound": -2466.7047167177325,
+      "gap": 0.0,
+      "variables": 770,
+      "constraints": 894
+    },
+    {
+      "experiment": "C3_2_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2460.573572677551,
+      "bound": -2460.5735726775506,
+      "gap": 0.0,
+      "variables": 770,
+      "constraints": 895
+    },
+    {
+      "experiment": "C4_0_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2473.0121085994556,
+      "bound": -2473.0121085994556,
+      "gap": 0.0,
+      "variables": 830,
+      "constraints": 924
+    },
+    {
+      "experiment": "C4_0_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2472.0524771219048,
+      "bound": -2472.0524771219048,
+      "gap": 0.0,
+      "variables": 830,
+      "constraints": 925
+    },
+    {
+      "experiment": "C4_0_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2480.757617199728,
+      "bound": -2480.757617199728,
+      "gap": 0.0,
+      "variables": 860,
+      "constraints": 956
+    },
+    {
+      "experiment": "C4_0_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2471.0952597936507,
+      "bound": -2471.0952597936507,
+      "gap": 0.0,
+      "variables": 860,
+      "constraints": 957
+    },
+    {
+      "experiment": "C4_1_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2476.248587023492,
+      "bound": -2476.248587023492,
+      "gap": 0.0,
+      "variables": 821,
+      "constraints": 948
+    },
+    {
+      "experiment": "C4_1_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2470.8188526126078,
+      "bound": -2470.8188526126055,
+      "gap": 0.0,
+      "variables": 821,
+      "constraints": 949
+    },
+    {
+      "experiment": "C4_1_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2452.678342186032,
+      "bound": -2452.678342186032,
+      "gap": 0.0,
+      "variables": 803,
+      "constraints": 930
+    },
+    {
+      "experiment": "C4_1_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2448.8277581278003,
+      "bound": -2448.827758127801,
+      "gap": 0.0,
+      "variables": 803,
+      "constraints": 931
+    },
+    {
+      "experiment": "C4_1_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2472.130982813787,
+      "bound": -2472.130982813788,
+      "gap": 3.6789907496638333e-16,
+      "variables": 804,
+      "constraints": 906
+    },
+    {
+      "experiment": "C4_1_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2465.3586816001816,
+      "bound": -2465.3586816001825,
+      "gap": 3.6890968789280014e-16,
+      "variables": 804,
+      "constraints": 907
+    },
+    {
+      "experiment": "C4_1_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2479.735405455873,
+      "bound": -2479.735405455873,
+      "gap": 0.0,
+      "variables": 827,
+      "constraints": 950
+    },
+    {
+      "experiment": "C4_1_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2477.989288960635,
+      "bound": -2477.989288960635,
+      "gap": 0.0,
+      "variables": 827,
+      "constraints": 951
+    },
+    {
+      "experiment": "C4_2_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2468.8532859505667,
+      "bound": -2468.8532859505667,
+      "gap": 0.0,
+      "variables": 814,
+      "constraints": 966
+    },
+    {
+      "experiment": "C4_2_2",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2466.33637537805,
+      "bound": -2466.3363753780477,
+      "gap": 0.0,
+      "variables": 814,
+      "constraints": 967
+    },
+    {
+      "experiment": "C4_2_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2478.1832670478007,
+      "bound": -2478.1832670478007,
+      "gap": 0.0,
+      "variables": 816,
+      "constraints": 955
+    },
+    {
+      "experiment": "C4_2_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2473.219361804263,
+      "bound": -2473.219361804264,
+      "gap": 0.0,
+      "variables": 816,
+      "constraints": 956
+    },
+    {
+      "experiment": "C4_2_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2468.3323741389568,
+      "bound": -2468.3323741389577,
+      "gap": 0.0,
+      "variables": 804,
+      "constraints": 918
+    },
+    {
+      "experiment": "C4_2_38",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2467.2035304056235,
+      "bound": -2467.2035304056244,
+      "gap": 0.0,
+      "variables": 804,
+      "constraints": 919
+    },
+    {
+      "experiment": "C4_2_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2471.6267665959185,
+      "bound": -2471.626766595918,
+      "gap": 0.0,
+      "variables": 815,
+      "constraints": 976
+    },
+    {
+      "experiment": "C4_2_69",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2468.564277403447,
+      "bound": -2468.5642774034472,
+      "gap": 0.0,
+      "variables": 815,
+      "constraints": 977
+    },
+    {
+      "experiment": "island_loop_2_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2474.1574731702494,
+      "bound": -2474.15747317025,
+      "gap": 0.0,
+      "variables": 774,
+      "constraints": 893
+    },
+    {
+      "experiment": "island_loop_2_33",
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2474.139982567982,
+      "bound": -2474.1399825679823,
+      "gap": 0.0,
+      "variables": 774,
+      "constraints": 894
+    },
+    {
+      "experiment": "substitute_2_38",
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 726,
+      "constraints": 807
+    },
+    {
+      "experiment": "C1_linked_p0",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2462.455056116735,
+      "bound": -2462.4550561167334,
+      "gap": 0.0,
+      "variables": 932,
+      "constraints": 1106,
+      "actual_wait": 94968.25,
+      "actual_u": 533
+    },
+    {
+      "experiment": "C1_linked_p0",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 0,
+      "proxy": -2452.124720858957,
+      "bound": -2452.124720858956,
+      "gap": 0.0,
+      "variables": 932,
+      "constraints": 1107,
+      "actual_wait": 98382.06666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "C1_linked_p1",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2464.1260166859865,
+      "bound": -2464.1260166859865,
+      "gap": 0.0,
+      "variables": 1046,
+      "constraints": 1424,
+      "actual_wait": 145398.76666666666,
+      "actual_u": 1384
+    },
+    {
+      "experiment": "C1_linked_p1",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2454.47060516771,
+      "bound": -2454.8789817315187,
+      "gap": 0.00016638071075245636,
+      "variables": 1046,
+      "constraints": 1425,
+      "actual_wait": 127932.0,
+      "actual_u": 1087
+    },
+    {
+      "experiment": "C1_linked_p2",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2477.619371374422,
+      "bound": -2477.619371374422,
+      "gap": 0.0,
+      "variables": 1165,
+      "constraints": 1686,
+      "actual_wait": 114085.71666666666,
+      "actual_u": 880
+    },
+    {
+      "experiment": "C1_linked_p2",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2476.3331127240817,
+      "bound": -2476.3331127240817,
+      "gap": 0.0,
+      "variables": 1165,
+      "constraints": 1687,
+      "actual_wait": 127174.6,
+      "actual_u": 1176
+    },
+    {
+      "experiment": "C4_linked_p2",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2502.0191818029025,
+      "bound": -2504.0207379733665,
+      "gap": 0.0007999763491108602,
+      "variables": 1040,
+      "constraints": 1498,
+      "actual_wait": 115053.33333333333,
+      "actual_u": 877
+    },
+    {
+      "experiment": "C4_linked_p2",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2503.9641206552383,
+      "bound": -2503.9641206552383,
+      "gap": 0.0,
+      "variables": 1040,
+      "constraints": 1499,
+      "actual_wait": 114980.31666666667,
+      "actual_u": 877
+    },
+    {
+      "experiment": "island_loop_linked_p2",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2482.5633251726986,
+      "bound": -2482.5633251726986,
+      "gap": 0.0,
+      "variables": 1060,
+      "constraints": 1517,
+      "actual_wait": 96597.55,
+      "actual_u": 533
+    },
+    {
+      "experiment": "island_loop_linked_p2",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2481.757991337596,
+      "bound": -2481.757991337596,
+      "gap": 0.0,
+      "variables": 1060,
+      "constraints": 1518,
+      "actual_wait": 96526.63333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "C2_linked_2",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2511.457038970975,
+      "bound": -2513.140671117051,
+      "gap": 0.0006703806276398889,
+      "variables": 1784,
+      "constraints": 2561,
+      "actual_wait": 130048.45,
+      "actual_u": 1174
+    },
+    {
+      "experiment": "C2_linked_3",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2462.4646249021316,
+      "bound": -2462.4646249021316,
+      "gap": 0.0,
+      "variables": 1213,
+      "constraints": 1701,
+      "actual_wait": 98024.08333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "anacortes_early_replan",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2362.736172227483,
+      "bound": -2365.5748008807714,
+      "gap": 0.0012014158358662885,
+      "variables": 1550,
+      "constraints": 1837,
+      "actual_wait": 82734.06666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "lopez_single_replan",
+      "candidate": 1,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 1218,
+      "constraints": 1456
+    },
+    {
+      "experiment": "clearance_3_replan",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2453.3097238621317,
+      "bound": -2453.3097238621317,
+      "gap": 0.0,
+      "variables": 1939,
+      "constraints": 2744,
+      "actual_wait": 95341.83333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "restricted_mooring_replan",
+      "candidate": 1,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 1094,
+      "constraints": 1439
+    },
+    {
+      "experiment": "turn_3_replan",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2502.543457889524,
+      "bound": -2502.543457889524,
+      "gap": 0.0,
+      "variables": 1136,
+      "constraints": 1593,
+      "actual_wait": 94873.66666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "turn_5_replan",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2502.543457889524,
+      "bound": -2502.543457889524,
+      "gap": 0.0,
+      "variables": 1136,
+      "constraints": 1593,
+      "actual_wait": 94873.66666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "sailing_110_new_legs_replan",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2524.767442315102,
+      "bound": -2524.767442315102,
+      "gap": 0.0,
+      "variables": 2502,
+      "constraints": 3809,
+      "actual_wait": 108019.98333333334,
+      "actual_u": 706
+    },
+    {
+      "experiment": "crew_budget_15_replan",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2544.870728949116,
+      "bound": -2544.870728949116,
+      "gap": 0.0,
+      "variables": 3309,
+      "constraints": 4878,
+      "actual_wait": 122090.2,
+      "actual_u": 763
+    },
+    {
+      "experiment": "strict_fit_frozen",
+      "candidate": 1,
+      "status": 2,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "nodes": null,
+      "proxy": null,
+      "bound": null,
+      "gap": null,
+      "variables": 727,
+      "constraints": 756
+    },
+    {
+      "experiment": "strict_fit_replan",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2554.4640962742856,
+      "bound": -2554.464096274286,
+      "gap": 0.0,
+      "variables": 3591,
+      "constraints": 5573,
+      "actual_wait": 97526.9,
+      "actual_u": 533
+    },
+    {
+      "experiment": "closure_notice_before_reveal",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2193.432559993288,
+      "bound": -2193.432559993288,
+      "gap": 0.0,
+      "variables": 2261,
+      "constraints": 2557,
+      "actual_wait": 75155.41666666667,
+      "actual_u": 533
+    },
+    {
+      "experiment": "closure_notice_before_reveal",
+      "candidate": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2190.9783386245804,
+      "bound": -2190.9783386245804,
+      "gap": 0.0,
+      "variables": 2261,
+      "constraints": 2558,
+      "actual_wait": 75006.58333333333,
+      "actual_u": 533
+    },
+    {
+      "experiment": "closure_notice_after_reveal",
+      "candidate": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "proxy": -2527.6248418975056,
+      "bound": -2527.6248418975056,
+      "gap": 0.0,
+      "variables": 1734,
+      "constraints": 2534,
+      "actual_wait": 100465.45,
+      "actual_u": 843
+    }
+  ],
+  "python": "C:\\Users\\zhaozhiyi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe"
+}
