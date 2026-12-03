@@ -1,0 +1,6 @@
+﻿scenario,reference_missed,completed_after_reference_miss,missed_increases_by_cohort_connection,missed_decreases_by_cohort_connection,net_change_vs_S0,saved_queue_person_hours,saved_hours_per_net_additional_miss
+S0,234,234,0,0,0,0.0,
+S0+,229,229,8,13,-5,3125.0,
+A,325,325,106,15,91,11028.299999999988,121.19010989010977
+B,310,310,84,8,76,11467.383333333331,150.88662280701752
+R,310,310,84,8,76,11467.383333333331,150.88662280701752

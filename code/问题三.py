@@ -1799,12 +1799,78 @@ def save(e, named, recommendation, recommended_name, policies, contrasts, robust
                   file, indent=2, ensure_ascii=False, default=str)
 
 
+def audit_published_results():
+    """Reconcile the reported tail waits and missed connections from saved ledgers."""
+    original = {
+        r["cohort_id"]: int(r["people"])
+        for r in q1.read_csv(q1.OUTPUT / "基准需求组.csv")
+        if 0 <= int(r["ready_min"]) < END
+    }
+    comparisons = (
+        ("Q1", q1.OUTPUT / "期末旅程账本.csv", "window_wait_minutes"),
+        ("Q2", q2.OUTPUT / "主情景期末旅程状态.csv", "wait_min"),
+        ("Q3_recommended", OUT / "推荐期末旅程状态.csv", "wait_min"),
+    )
+    p90_rows = []
+    people = sum(original.values())
+    for scenario, ledger, wait_field in comparisons:
+        seen = Counter()
+        wait = Counter()
+        for row in q1.read_csv(ledger):
+            cohort = row["cohort_id"]
+            if cohort in original:
+                n = int(row["people"]) if "people" in row else int(row["units"]) * int(row["size"])
+                seen[cohort] += n
+                wait[int(row[wait_field])] += n
+        assert seen == original, (scenario, "Common cohort weights differ from Q1")
+        running = 0
+        for minutes, n in sorted(wait.items()):
+            running += n
+            if running >= (9 * people + 9) // 10:
+                p90_rows.append(dict(scenario=scenario, people=people, p90_minutes=minutes, source=ledger.name))
+                break
+    write(OUT, "共同需求候渡P90", p90_rows)
+
+    missed = defaultdict(Counter)
+    completed = Counter()
+    strategies = q1.read_csv(OUT / "策略对比.csv")
+    for row in q1.read_csv(OUT / "参考衔接与失接.csv"):
+        if row["reason"] != "caught":
+            s = row["scenario"]
+            key = (row["cohort_id"], row["incoming_service"], row["outgoing_service"])
+            n = int(row["people"])
+            missed[s][key] += n
+            if row["final_state"] == "completed":
+                completed[s] += n
+    baseline = sum(missed["S0"].values())
+    reference_wait = next(float(r["person_hours"]) for r in strategies if r["scenario"] == "S0")
+    missed_rows = []
+    for row in strategies:
+        s = row["scenario"]
+        gains = sum((missed[s] - missed["S0"]).values())
+        losses = sum((missed["S0"] - missed[s]).values())
+        total = int(row["missed"])
+        assert total == sum(missed[s].values()) == baseline + gains - losses
+        saved = reference_wait - float(row["person_hours"])
+        missed_rows.append(dict(
+            scenario=s, reference_missed=total, completed_after_reference_miss=completed[s],
+            missed_increases_by_cohort_connection=gains, missed_decreases_by_cohort_connection=losses,
+            net_change_vs_S0=total - baseline, saved_queue_person_hours=saved,
+            saved_hours_per_net_additional_miss=saved / (total - baseline) if total > baseline else "",
+        ))
+    write(OUT, "参考衔接权衡核对", missed_rows)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--seconds", type=float, default=10, help="time limit per sparse-MILP invocation")
     parser.add_argument("--wide", action="store_true", help="expand routing offsets and column counts")
     parser.add_argument("--quick", action="store_true", help="skip scenario-specific reoptimization")
+    parser.add_argument("--audit-results", action="store_true", help="audit saved ledgers without rescheduling")
     options = parser.parse_args()
+    if options.audit_results:
+        audit_published_results()
+        return
     started = time.monotonic()
     n = Network(q2.Scenario("TYBC", "TYBC"))
     e = Experiments(n, options.seconds)
@@ -1824,6 +1890,7 @@ def main():
     contrasts, _ = e.counterfactuals(library, s0, s0plus, recommendation)
     sensitivity = robustness(e, s0, recommendation, full, options.quick)
     save(e, named, recommendation, preferred, policies, contrasts, sensitivity, library, time.monotonic() - started)
+    audit_published_results()
     print("Saved", OUT, flush=True)
 
 

@@ -1,6 +1,7 @@
 """Vector figures for Q3, built exclusively from the exported result tables."""
 
 import csv
+import json
 
 import matplotlib
 
@@ -34,6 +35,17 @@ def write(fig, stem):
     for suffix in ("pdf", "png"):
         fig.savefig(OUT / f"{stem}.{suffix}", dpi=170, bbox_inches="tight", facecolor="white")
     plt.close(fig)
+
+
+def displayed_strategies():
+    with (q3.OUT / "运行摘要.json").open(encoding="utf-8") as file:
+        recommended = json.load(file)["recommended"]
+    labels = {tag: tag for tag in TAGS}
+    if recommended in labels and recommended != "R":
+        labels[recommended] = f"{recommended} (Rec.)"
+        del labels["R"]
+        return labels, recommended
+    return labels, "R"
 
 
 def timetables():
@@ -86,41 +98,53 @@ def policy():
     cases = read("策略对比")
     sweep = read("间隔政策扫描")
     coverage = read("社区保底与断档")
+    labels, recommended = displayed_strategies()
     fig, axes = plt.subplots(1, 3, figsize=(13, 4))
-    offsets = {"A": (4, 5), "B": (4, -11), "S0": (5, 7), "S0+": (6, -11), "R": (5, 11)}
+    offsets = {"A": (4, 5), "B": (5, 6), "S0": (5, 7), "S0+": (6, -11), "R": (5, 11)}
     for r in cases:
         k = r["scenario"]
-        if k == "R" and any(
-                b["scenario"] == "B" and b["person_hours"] == r["person_hours"]
-                and b["halfday_void"] == r["halfday_void"] for b in cases):
+        if k not in labels:
             continue
         a, b = float(r["person_hours"]), float(r["halfday_void"])
-        axes[0].scatter(a / 1000, b, marker="D" if k == "R" else "o", s=50, color=TAGS[k])
-        label = "B / R" if k == "B" and any(
-            rec["scenario"] == "R" and rec["person_hours"] == r["person_hours"]
-            and rec["halfday_void"] == r["halfday_void"] for rec in cases) else k
-        axes[0].annotate(label, (a / 1000, b), xytext=offsets[k], textcoords="offset points")
+        axes[0].scatter(a / 1000, b, marker="D" if k == recommended else "o", s=50, color=TAGS[k])
+        axes[0].annotate(labels[k], (a / 1000, b), xytext=offsets[k], textcoords="offset points")
     axes[0].set_xlabel("Passenger queue-hours (thousands)")
     axes[0].set_ylabel("Uncovered OD × mode × half-day cells")
     axes[0].set_title("(a) Realized policy comparison", loc="left")
-    for m, shape in (("A", "o"), ("B", "s")):
-        rs = [r for r in sweep if r["strategy"] == m and r["threshold"] != "inf"]
-        for r in rs:
-            y = float(r.get("lower_bound_gap") or r.get("worst_gap_min") or 0)
-            if y:
-                axes[1].scatter(float(r["threshold"]), y, color=TAGS[m], marker=shape,
-                                facecolors="none" if m == "B" else TAGS[m], s=52)
-        if rs:
-            axes[1].plot((160, 390), (160, 390), "--", color="#808891", lw=1)
+    points = defaultdict(set)
+    for row in sweep:
+        y = row.get("lower_bound_gap") or row.get("worst_gap_min")
+        if row["threshold"] != "inf" and y:
+            key = float(row["threshold"]), float(y), row["status"]
+            points[key].add(row["strategy"])
+    for (limit, gap, status), strategies in sorted(points.items()):
+        if len(strategies) == 2:
+            color, marker = WARM if "infeasible" in status else COOL, "x"
+        else:
+            strategy = next(iter(strategies))
+            color, marker = TAGS[strategy], "o" if strategy == "A" else "s"
+        axes[1].scatter(limit, gap, color=color, marker=marker, s=40)
+    if points:
+        lower, upper = min(key[0] for key in points), max(key[0] for key in points)
+        axes[1].plot((lower - 10, upper + 10), (lower - 10, upper + 10), "--", color="#808891", lw=1)
+        axes[1].set_xticks(sorted({key[0] for key in points}))
+    witness = next((r for r in sweep if r["status"] == "optimistic_union_infeasible"
+                    and r.get("witness_origin") and r.get("witness_destination")), None)
+    if witness:
+        origin, destination = (SHORT[witness[k]] for k in ("witness_origin", "witness_destination"))
+        mode = "vehicles" if witness["witness_mode"] == "car" else "walk-on"
+        caption = (f"Day {witness['witness_day']}: {origin} → {destination} ({mode})\n"
+                   f"No eligible sailing in the {witness['lower_bound_gap']}-min window")
+        axes[1].text(.03, .82, caption, transform=axes[1].transAxes, va="top", fontsize=8, color=DARK)
     axes[1].set_xlabel("Policy cap on service gap (min)")
     axes[1].set_ylabel("Worst gap or optimistic lower bound (min)")
     axes[1].set_title("(b) Gap limits versus available service", loc="left")
-    for tag in TAGS:
+    for tag in labels:
         subset = [r for r in coverage if r["scenario"] == tag and r["mode"] == "car"]
         total = sum(int(r["demand_people"]) for r in subset)
         unserved = sum(int(r["not_boarded_in_period"]) for r in subset)
-        axes[2].bar(tag, 100 * unserved / max(total, 1), color=TAGS[tag], width=.6,
-                    hatch="//" if tag == "R" else None, edgecolor="white", linewidth=.5)
+        axes[2].bar(labels[tag], 100 * unserved / max(total, 1), color=TAGS[tag], width=.6,
+                    hatch="//" if tag == recommended else None, edgecolor="white", linewidth=.5)
     axes[2].set_xlabel("Schedule")
     axes[2].set_ylabel("Vehicle-party riders not boarded in period (%)")
     axes[2].set_title("(c) Actual boarding within service cells", loc="left")
@@ -132,6 +156,7 @@ def policy():
 
 def transfer():
     effects = read("分方向旅程得失")
+    labels, recommended = displayed_strategies()
     by_od = defaultdict(float)
     by_case = defaultdict(lambda: [0., 0.])
     for r in effects:
@@ -140,23 +165,23 @@ def transfer():
         if r["scenario"] == "R":
             by_od[r["origin"], r["destination"], r["mode"]] += dt
     fig, (left, right) = plt.subplots(1, 2, figsize=(12, 5), gridspec_kw={"width_ratios": [0.8, 1.4]})
-    case_order = ["S0+", "A", "B", "R"]
+    case_order = [s for s in labels if s != "S0"]
     for i, label in enumerate(case_order):
         gain, loss = by_case[label]
         left.barh(i, gain / 1000, color=COOL)
         left.barh(i, -loss / 1000, color=WARM)
         left.scatter((gain - loss) / 1000, i, c=DARK, marker="D", s=24, zorder=5)
-    left.set_yticks(range(len(case_order)), case_order)
+    left.set_yticks(range(len(case_order)), [labels[s] for s in case_order])
     left.invert_yaxis()
     left.set_xlabel("Local savings (+) and losses (−), thousand passenger-hours")
     left.set_title("(a) Matched local gains and losses versus S0", loc="left")
     keys = sorted(by_od, key=lambda k: -abs(by_od[k]))[:12]
     keys.sort(key=lambda k: by_od[k])
-    labels = [f"{SHORT[o]} → {SHORT[d]} · {'vehicle' if m == 'car' else m}" for o, d, m in keys]
+    od_labels = [f"{SHORT[o]} → {SHORT[d]} · {'vehicle' if m == 'car' else m}" for o, d, m in keys]
     values = [by_od[k] / 1000 for k in keys]
-    right.barh(labels, values, color=[COOL if v < 0 else WARM for v in values])
+    right.barh(od_labels, values, color=[COOL if v < 0 else WARM for v in values])
     right.invert_yaxis()
-    right.set_xlabel("Change under R, thousand passenger queue-hours")
+    right.set_xlabel(f"Change under {labels[recommended]}, thousand passenger queue-hours")
     right.set_title("(b) Largest directed changes by original journey", loc="left")
     for ax in (left, right):
         ax.axvline(0, color=DARK, lw=.9)
@@ -182,11 +207,33 @@ def sensitivities():
     left.invert_yaxis()
     left.set_xlabel("Change versus paired reference (thousand queue-hours)")
     left.set_title("(a) Tested actions and sign reversals", loc="left")
-    show = [r for r in sensitivity if r["status"] == "replayed"]
-    for i, r in enumerate(show):
-        saved = float(r["saved_hours"]) / 1000
-        right.barh(i, saved, color=WARM if saved < 0 else COOL if r["kind"] != "bounded_replan" else BLUE,
-                   hatch="//" if r["kind"] == "bounded_replan" else None, edgecolor="white", linewidth=.5)
+    grouped = defaultdict(list)
+    for row in sensitivity:
+        grouped[row["scenario"]].append(row)
+    show = []
+    for rows in grouped.values():
+        selected = next((r for r in rows if r["status"] == "replayed"), rows[-1])
+        fixed_certified = all(r["status"] != "fixed_calendar_not_certified" for r in rows)
+        show.append((selected, fixed_certified))
+    for i, (r, fixed_certified) in enumerate(show):
+        if r["status"] != "replayed":
+            right.scatter(0, i, facecolors="white", edgecolors=WARM, s=23, zorder=3)
+            note = "No admissible replan"
+        else:
+            saved = float(r["saved_hours"]) / 1000
+            replan = r["kind"] == "bounded_replan"
+            right.barh(i, saved, color=WARM if saved < 0 else BLUE if replan else COOL,
+                       hatch="//" if replan else None, edgecolor="white", linewidth=.5)
+            if saved == 0:
+                right.scatter(0, i, color=BLUE, marker="D", s=19, zorder=3)
+                note = "0 (bounded replan)"
+            elif not fixed_certified:
+                note = "Bounded replan"
+            else:
+                continue
+        x = max(0, float(r["saved_hours"] or 0) / 1000)
+        right.annotate(note, (x, i), xytext=(7, 0), textcoords="offset points",
+                       va="center", fontsize=7.5)
     names = {
         "demand_080": "Demand −20%", "demand_120": "Demand +20%",
         "patience_120": "Patience 120 min", "patience_240": "Patience 240 min",
@@ -196,7 +243,7 @@ def sensitivities():
         "turn_3": "+3 min turnaround", "turn_5": "+5 min turnaround", "crew_budget_15": "Crew window",
         "strict_fit": "Tighter berth fit", "closure_notice": "Late closure notice", "sailing_110_new_legs": "New sailing +10%",
     }
-    right.set_yticks(range(len(show)), [names.get(r["scenario"], r["scenario"]) for r in show], fontsize=8)
+    right.set_yticks(range(len(show)), [names.get(r["scenario"], r["scenario"]) for r, _ in show], fontsize=8)
     right.invert_yaxis()
     right.set_xlabel("Saving versus matched S0 (thousand queue-hours)")
     right.set_title("(b) Demand and operating sensitivity", loc="left")
