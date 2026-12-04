@@ -1,0 +1,83 @@
+﻿suite,scenario,policy,error
+core,D50_R18,rolling,"Traceback (most recent call last):
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1284, in batch_job
+    global WORKER_NET
+                    ^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1104, in run_case
+    table,profiles = net.table(plan,params,prior=sim.table)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1149, in metrics_for
+    ref = net.normal_queues.get(key,[0]*(END+1))
+                                     ^^^^
+TypeError: can only concatenate str (not ""int"") to str
+"
+core,D50_R24,rolling,"Traceback (most recent call last):
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1284, in batch_job
+    global WORKER_NET
+                    ^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1104, in run_case
+    table,profiles = net.table(plan,params,prior=sim.table)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1149, in metrics_for
+    ref = net.normal_queues.get(key,[0]*(END+1))
+                                     ^^^^
+TypeError: can only concatenate str (not ""int"") to str
+"
+core,D50_Rdiff,rolling,"Traceback (most recent call last):
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1282, in batch_job
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1104, in run_case
+    table,profiles = net.table(plan,params,prior=sim.table)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1149, in metrics_for
+    ref = net.normal_queues.get(key,[0]*(END+1))
+                                     ^^^^
+TypeError: can only concatenate str (not ""int"") to str
+"
+pressure,compound,rolling,"Traceback (most recent call last):
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1282, in batch_job
+    if fixed is None:
+               ^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1104, in run_case
+    elif t==START:
+          ^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1149, in metrics_for
+    set(current.removed)|max_names))
+    ^^^^
+TypeError: can only concatenate str (not ""int"") to str
+"
+authorized150,D50_R18,rolling,"Traceback (most recent call last):
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1284, in batch_job
+    if (label,case.name,""fixed"") not in self.results:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1104, in run_case
+    elif t==START:
+          ^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1149, in metrics_for
+    set(current.removed)|max_names))
+    ^^^^
+TypeError: can only concatenate str (not ""int"") to str
+"
+authorized150,D50_R24,rolling,"Traceback (most recent call last):
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1284, in batch_job
+    if (label,case.name,""fixed"") not in self.results:
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1104, in run_case
+    elif t==START:
+          ^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1149, in metrics_for
+    set(current.removed)|max_names))
+    ^^^^
+TypeError: can only concatenate str (not ""int"") to str
+"
+authorized150,D50_Rdiff,rolling,"Traceback (most recent call last):
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1282, in batch_job
+    if fixed is None:
+               ^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1104, in run_case
+    elif t==START:
+          ^^^^^^^^^
+  File ""C:\Users\zhaozhiyi\Desktop\美赛第二题\code\问题五.py"", line 1149, in metrics_for
+    set(current.removed)|max_names))
+    ^^^^
+TypeError: can only concatenate str (not ""int"") to str
+"

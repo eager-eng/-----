@@ -1,0 +1,5 @@
+﻿suite,scenario,mode,vessel,call,release,hours,origin,destination,depart,arrive,slip_out,slip_in,cars_allowed,capacity,empty
+pressure,late_observation,rolling,F,1800,2740,15.75,1,10,2190,2275,2,1,True,748,False
+pressure,late_observation,rolling,F,1800,2740,15.75,10,1,2310,2395,1,1,True,748,False
+pressure,late_observation,rolling,F,1800,2740,15.75,1,10,2520,2605,1,1,True,748,False
+pressure,late_observation,rolling,F,1800,2740,15.75,10,1,2640,2725,1,2,True,748,False

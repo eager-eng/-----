@@ -1,0 +1,53 @@
+{
+  "compute": {
+    "step": 30,
+    "count": 12,
+    "horizon": 5760,
+    "net_guard": 0.05,
+    "group_guard": 0.25,
+    "allowance": 0,
+    "value": 2,
+    "gap": 180,
+    "low_pressure": 0.8,
+    "ship_count": 2,
+    "missed_cap": null,
+    "delay": 0
+  },
+  "pilot": [
+    {
+      "config": {
+        "step": 30,
+        "count": 12,
+        "horizon": 5760,
+        "net_guard": 0.05,
+        "group_guard": 0.25,
+        "allowance": 0,
+        "value": 2,
+        "gap": 180,
+        "low_pressure": 0.8,
+        "ship_count": 2,
+        "missed_cap": null,
+        "delay": 0
+      },
+      "estimated_9_seconds": 1693.458233100042
+    }
+  ],
+  "elapsed_seconds": 1275.5249025999947,
+  "cases": 9,
+  "worst": 17215.41666666667,
+  "median": 23702.75,
+  "regression": {
+    "q1_wait_min": 2071010,
+    "q2_wait_min": 5711705,
+    "q4_b_wait_min": 5023662,
+    "q4_F_wait_min": 3886754,
+    "q4_archived_F_sailings": 6
+  },
+  "failed": 7,
+  "initial_ordinary": {
+    "name": "as_planned",
+    "fee": 0
+  },
+  "unresolved": [],
+  "merged_retries": true
+}

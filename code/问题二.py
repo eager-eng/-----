@@ -139,11 +139,15 @@ class Dispatcher:
             return min(gap, 10 if prior.ship == "33" else 15) if self.scenario.compress_turn else gap
         return min(gap, 10)
 
+    def outage_for(self, ship):
+        return OUTAGE if ship in self.scenario.stopped else None
+
     def build_blocks(self):
         blocks, schedule = {}, {}
         for ship, original in self.chains.items():
             block = []
             position = original[0].origin
+            outage = self.outage_for(ship)
             for leg in original:
                 if leg.id in self.cancelled:
                     continue
@@ -152,10 +156,10 @@ class Dispatcher:
                 if prior:
                     depart = max(depart, schedule[prior.id][1] + self.turn(prior, leg))
                 arrive = depart + leg.arr - leg.dep
-                if ship in self.scenario.stopped and (
-                    OUTAGE[0] <= leg.dep < OUTAGE[1] or OUTAGE[0] <= depart < OUTAGE[1]
-                    or (leg.id in self.empty and overlap(depart, arrive, *OUTAGE))
-                    or (self.scenario.strict_outage and depart < OUTAGE[0] < arrive)
+                if outage and (
+                    outage[0] <= leg.dep < outage[1] or outage[0] <= depart < outage[1]
+                    or (leg.id in self.empty and overlap(depart, arrive, *outage))
+                    or (self.scenario.strict_outage and depart < outage[0] < arrive)
                 ):
                     self.cancelled[leg.id] = "vessel_outage"
                     continue
@@ -551,10 +555,11 @@ def verify_execution(execution, dispatcher):
             assert arrive-depart == leg.arr-leg.dep
             assert previous is None or previous <= depart
             assert leg.dep <= depart <= leg.dep+dispatcher.scenario.max_delay
-            if ship in dispatcher.scenario.stopped:
-                assert not OUTAGE[0]<=depart<OUTAGE[1]
+            outage = dispatcher.outage_for(ship)
+            if outage:
+                assert not outage[0]<=depart<outage[1]
                 if dispatcher.scenario.strict_outage:
-                    assert not depart<OUTAGE[0]<arrive
+                    assert not depart<outage[0]<arrive
             position = leg.destination
             previous = arrive
 

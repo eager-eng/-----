@@ -1,0 +1,13 @@
+﻿suite,scenario,mode,vessel,call,release,hours,origin,destination,depart,arrive,slip_out,slip_in,cars_allowed,capacity,empty
+core,D50_R18,rolling,F,1680,2620,15.75,1,10,2070,2155,2,1,True,748,False
+core,D50_R18,rolling,F,1680,2620,15.75,10,1,2190,2275,1,2,True,748,False
+core,D50_R18,rolling,F,1680,2620,15.75,1,10,2400,2485,2,1,True,748,False
+core,D50_R18,rolling,F,1680,2620,15.75,10,1,2520,2605,1,2,True,748,False
+core,D50_R24,rolling,F,1680,2620,15.75,1,10,2070,2155,2,1,True,748,False
+core,D50_R24,rolling,F,1680,2620,15.75,10,1,2190,2275,1,2,True,748,False
+core,D50_R24,rolling,F,1680,2620,15.75,1,10,2400,2485,2,1,True,748,False
+core,D50_R24,rolling,F,1680,2620,15.75,10,1,2520,2605,1,2,True,748,False
+core,D50_Rdiff,rolling,F,1680,2620,15.75,1,10,2070,2155,2,1,True,748,False
+core,D50_Rdiff,rolling,F,1680,2620,15.75,10,1,2190,2275,1,2,True,748,False
+core,D50_Rdiff,rolling,F,1680,2620,15.75,1,10,2400,2485,2,1,True,748,False
+core,D50_Rdiff,rolling,F,1680,2620,15.75,10,1,2520,2605,1,2,True,748,False

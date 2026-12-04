@@ -1,0 +1,7 @@
+﻿suite,scenario,method,reason,count
+pressure,late_observation,rolling,replays,798
+pressure,late_observation,rolling,rounds_3,21
+pressure,late_observation,rolling,rounds_5,10
+pressure,late_observation,rolling,economic_gate,52
+pressure,late_observation,rolling,network_wait,18
+pressure,late_observation,rolling,physical_filtered,23

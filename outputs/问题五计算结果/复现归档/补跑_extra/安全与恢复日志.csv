@@ -1,0 +1,4 @@
+﻿suite,scenario,method,minute,event,vessels,charged
+trigger_120_1,D30_R24,rolling,4980,recovery_confirmed,,162375.0
+trigger_240_3,D30_R24,rolling,4980,recovery_confirmed,,0
+wait_one_round,D30_R24,rolling,4980,recovery_confirmed,,0
