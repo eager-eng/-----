@@ -1,0 +1,4 @@
+﻿code,base,passengers,cars,lead,hours,fixed,hourly,unload,load,crew_people,independent
+F,1,748,64,360,48,60000,6500,10,25,12,False
+P1,10,49,0,120,36,10000,1500,5,10,3,True
+P2,1,250,0,240,36,20000,2800,5,10,6,False

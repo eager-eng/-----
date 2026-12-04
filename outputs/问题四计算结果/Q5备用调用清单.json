@@ -1,0 +1,209 @@
+{
+  "source": "Q4 scenario-conditioned finite search, not an observed availability guarantee",
+  "budget": 1200000,
+  "thresholds": [
+    {
+      "weight": 1,
+      "id": "B-004",
+      "combo": "F",
+      "total_cost": 204625.0,
+      "additional_cost": 0.0,
+      "best_alternative_nb": 130285.3333333332,
+      "breakeven_allin": 373299.6666666667,
+      "switching_allin": 243014.3333333335,
+      "budget_ship": 1200000.0,
+      "maximum_ship_quote": 243014.3333333335
+    },
+    {
+      "weight": 2,
+      "id": "B-004",
+      "combo": "F",
+      "total_cost": 204625.0,
+      "additional_cost": 0.0,
+      "best_alternative_nb": 503288.6666666664,
+      "breakeven_allin": 752222.3333333334,
+      "switching_allin": 248933.66666666698,
+      "budget_ship": 1200000.0,
+      "maximum_ship_quote": 248933.66666666698
+    }
+  ],
+  "contracts": [
+    {
+      "id": "B-004",
+      "combo": "F",
+      "cost": 204625.0,
+      "economics": {
+        "nb1": 168674.6666666667,
+        "nb2": 547597.3333333334,
+        "g1": 18664.983333333334,
+        "g2": 37611.11666666667
+      },
+      "contracts": [
+        {
+          "id": "B-004",
+          "vessel": "F",
+          "base": "1",
+          "call_min": 1680,
+          "ready_min": 2040,
+          "release_min": 3010,
+          "billed_hours": 22.25,
+          "shipment_cost": 204625.0,
+          "shuttle_cost": 0,
+          "sail_hours": 8.5,
+          "deadhead_hours": 0.0
+        }
+      ]
+    },
+    {
+      "id": "B-023",
+      "combo": "P1",
+      "cost": 22000,
+      "economics": {
+        "nb1": -5281.0000000001055,
+        "nb2": 9839.99999999976,
+        "g1": 835.9499999999947,
+        "g2": 1591.999999999988
+      },
+      "contracts": [
+        {
+          "id": "B-023",
+          "vessel": "P1",
+          "base": "10",
+          "call_min": 2070,
+          "ready_min": 2190,
+          "release_min": 2385,
+          "billed_hours": 8,
+          "shipment_cost": 22000.0,
+          "shuttle_cost": 0,
+          "sail_hours": 2.3333333333333335,
+          "deadhead_hours": 0.0
+        }
+      ]
+    },
+    {
+      "id": "B-128",
+      "combo": "P2",
+      "cost": 52900.0,
+      "economics": {
+        "nb1": 24124.333333333387,
+        "nb2": 103105.00000000009,
+        "g1": 3851.2166666666694,
+        "g2": 7800.250000000005
+      },
+      "contracts": [
+        {
+          "id": "B-128",
+          "vessel": "P2",
+          "base": "1",
+          "call_min": 2220,
+          "ready_min": 2460,
+          "release_min": 2921,
+          "billed_hours": 11.75,
+          "shipment_cost": 52900.0,
+          "shuttle_cost": 0,
+          "sail_hours": 5.666666666666667,
+          "deadhead_hours": 0.0
+        }
+      ]
+    },
+    {
+      "id": "B-154",
+      "combo": "F+P2",
+      "cost": 171400.0,
+      "economics": {
+        "nb1": -62833.33333333337,
+        "nb2": 48006.333333333285,
+        "g1": 5428.333333333331,
+        "g2": 10970.316666666664
+      },
+      "contracts": [
+        {
+          "id": "B-154",
+          "vessel": "F",
+          "base": "1",
+          "call_min": 1680,
+          "ready_min": 2040,
+          "release_min": 2220,
+          "billed_hours": 9.0,
+          "shipment_cost": 118500.0,
+          "shuttle_cost": 0,
+          "sail_hours": 1.6666666666666667,
+          "deadhead_hours": 0.0
+        },
+        {
+          "id": "B-154",
+          "vessel": "P2",
+          "base": "1",
+          "call_min": 2220,
+          "ready_min": 2460,
+          "release_min": 2921,
+          "billed_hours": 11.75,
+          "shipment_cost": 52900.0,
+          "shuttle_cost": 0,
+          "sail_hours": 5.666666666666667,
+          "deadhead_hours": 0.0
+        }
+      ]
+    }
+  ],
+  "latest_positive_calls": [
+    {
+      "vessel": "F",
+      "weight": 1,
+      "latest_call_among_retained": 2400,
+      "combo": "F",
+      "comparison": "B-006"
+    },
+    {
+      "vessel": "F",
+      "weight": 2,
+      "latest_call_among_retained": 2400,
+      "combo": "F",
+      "comparison": "B-006"
+    },
+    {
+      "vessel": "P1",
+      "weight": 1,
+      "latest_call_among_retained": 2250,
+      "combo": "F+P1",
+      "comparison": "B-047"
+    },
+    {
+      "vessel": "P1",
+      "weight": 2,
+      "latest_call_among_retained": 2250,
+      "combo": "F+P1",
+      "comparison": "B-047"
+    },
+    {
+      "vessel": "P2",
+      "weight": 1,
+      "latest_call_among_retained": 2520,
+      "combo": "P2",
+      "comparison": "B-133"
+    },
+    {
+      "vessel": "P2",
+      "weight": 2,
+      "latest_call_among_retained": 2520,
+      "combo": "P2",
+      "comparison": "B-133"
+    }
+  ],
+  "recovery": {
+    "window_min": 60,
+    "confirmation_after_min": 60
+  },
+  "authorization": {
+    "P1": "approved independent landing and complete shore connection",
+    "F": "fit and legal vehicle OD at both ends",
+    "P2": "approved bow-loading compatible WSF slips"
+  },
+  "recourse": [
+    "verify quote before signing",
+    "use only approved alternate single berth",
+    "retime within the already paid window",
+    "stay in safe mooring or return and close contract"
+  ],
+  "do_not_use_as_observation": "Q3 residual snapshots and Q4 matched full-window comparisons"
+}

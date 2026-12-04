@@ -456,6 +456,7 @@ class Simulation:
         self.window_departures = []
         self.first_attempt = Counter()
         self.first_refused = Counter()
+        self.first_success_by_cohort = Counter()
         self.refused_by_port = Counter()
         self.tie_legs = set()
         self.checks = Counter()
@@ -599,6 +600,10 @@ class Simulation:
     def record_capacity_refusal(self, leg, party, units, reason):
         self.refused_by_port[leg.origin] += units*party.cohort.size
 
+    def loading_key(self, item, tie):
+        party, category = item
+        return category != "reserved", party.ready, category != tie, party.id
+
     def depart(self, leg, t):
         cp,cv = self.capacity(leg)
         carry_p = sum(p.count*p.cohort.size for p in self.onboard[leg.ship])
@@ -635,7 +640,7 @@ class Simulation:
         if self.start<=t<self.end and any(len(kinds)==2 for kinds in times.values()):
             self.tie_legs.add(leg.id)
         tie = "car" if self.params.cars_first else "walk"
-        candidates.sort(key=lambda item: (item[1]!="reserved",item[0].ready,item[1]!=tie,item[0].id))
+        candidates.sort(key=lambda item: self.loading_key(item,tie))
         boarded_p = boarded_v = boarded_reserved = 0
         hold = self.reserve_downstream(leg,cv)
         blocked = {}
@@ -662,6 +667,8 @@ class Simulation:
             n = 0 if lane in blocked else min(p.count,max_p,max_v)
             remaining = p.count-n
             if n:
+                if first and in_window:
+                    self.first_success_by_cohort[p.cohort.id] += n
                 s = self.table.services[p.path[0]]
                 if mode=="car" and s.car_status=="prohibited":
                     raise AssertionError(s.id)

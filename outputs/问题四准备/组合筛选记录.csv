@@ -1,0 +1,15 @@
+﻿fine,combo,tested,over_budget,resource_conflicts,feasible
+False,F,9,0,0,9
+False,P1,14,0,0,14
+False,P2,9,0,0,9
+False,F+P1,126,0,0,126
+False,F+P2,81,0,73,8
+False,P1+P2,126,0,0,126
+False,F+P1+P2,1134,0,1022,112
+True,F,14,0,0,14
+True,P1,18,0,0,18
+True,P2,13,0,0,13
+True,F+P1,252,0,0,252
+True,F+P2,182,0,173,9
+True,P1+P2,234,0,0,234
+True,F+P1+P2,3276,0,3114,162
